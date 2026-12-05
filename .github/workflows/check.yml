@@ -1,0 +1,27 @@
+# Builds the site on every branch except main, so a change shows a green tick before it is merged.
+# Deploying stays in static.yml, which runs on main only.
+name: Check the build
+
+on:
+  push:
+    branches-ignore: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install Eleventy
+        run: npm ci
+      - name: Build the site
+        run: npm run build

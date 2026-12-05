@@ -8,7 +8,7 @@ var store={get:function(k,d){try{return localStorage.getItem("fa-"+k)||d}catch(e
 var page=document.body.getAttribute("data-page")||"";
 
 /* ---------- reading settings ---------- */
-var PAPER={dots:"radial-gradient(var(--ccfcabd) 1.2px, transparent 1.3px)",lined:"linear-gradient(var(--cddd8cc) 1px, transparent 1px)",grid:"linear-gradient(90deg, var(--cddd8cc) 1px, transparent 1px), linear-gradient(var(--cddd8cc) 1px, transparent 1px)",blank:"none"};
+var PAPER={dots:"radial-gradient(var(--paper-dot) 1.2px, transparent 1.3px)",lined:"linear-gradient(var(--paper-line) 1px, transparent 1px)",grid:"linear-gradient(90deg, var(--paper-line) 1px, transparent 1px), linear-gradient(var(--paper-line) 1px, transparent 1px)",blank:"none"};
 var SIZE={dots:"22px 22px",lined:"100% 32px",grid:"28px 28px",blank:"auto"};
 var bg=$("main > div > div[aria-hidden='true']"), own=bg?{img:bg.style.backgroundImage,size:bg.style.backgroundSize}:null;
 function apply(){
@@ -111,7 +111,7 @@ if(page==="beeline-conversational-layer"){
     var lbtns=$$("[data-v]",lseg);
     function showView(v){
       views.forEach(function(x){x.parentNode.classList.toggle("nb-hidden",x.dataset.layerView!==v)});
-      lbtns.forEach(function(x){var on=x.dataset.v===v;x.setAttribute("aria-current",on?"true":"false");x.style.background=on?"var(--c1e1e1e)":"var(--cfbfaf6)";x.style.color=on?"var(--cf4f2ec)":"var(--c1e1e1e)"});
+      lbtns.forEach(function(x){var on=x.dataset.v===v;x.setAttribute("aria-current",on?"true":"false");x.style.background=on?"var(--ink)":"var(--card)";x.style.color=on?"var(--paper)":"var(--ink)"});
     }
     lbtns.forEach(function(x){x.addEventListener("click",function(e){e.preventDefault();showView(x.dataset.v);if(history.replaceState)history.replaceState(null,"","#layer-"+x.dataset.v)})});
     showView(location.hash==="#layer-next"?"next":"now");
@@ -120,7 +120,7 @@ if(page==="beeline-conversational-layer"){
 
 /* ---------- Learning Meter walkthrough ---------- */
 if(page==="learning-meter"&&$("#lmw")){
-  var BAND={100:["var(--c83996f)","var(--ceef3e9)","var(--c4d5f3e)"],80:["var(--ca89660)","var(--cf6f1e3)","var(--c6f5f2c)"],60:["var(--c8f80a8)","var(--cf0edf5)","var(--c5d4f78)"],0:["var(--cb07070)","var(--cf7ecec)","var(--c8a4848)"]};
+  var BAND={100:["var(--sage)","var(--sage-soft)","var(--sage-deep)"],80:["var(--honey)","var(--honey-soft)","var(--honey-deep)"],60:["var(--lilac)","var(--lilac-soft)","var(--lilac-deep)"],0:["var(--rose)","var(--rose-soft)","var(--rose-deep)"]};
   function band(s){return s>=90?100:s>=70?80:s>=40?60:0}
   var ANSWERS=[
    {id:"a1",said:"It’s half past six.",stt:"its half past six",clean:"it's half past six",seen:true,expected:100,tuned:{score:100,fb:"Great job! That's exactly right."},early:{score:100,fb:"Great job! Your answer is perfect!"}},
@@ -167,7 +167,7 @@ if(tp){
   function showTrail(id){
     trails.forEach(function(t){t.classList.toggle("nb-hidden",t.dataset.trail!==id)});
     picks.forEach(function(p){var on=p.dataset.pick===id;p.setAttribute("aria-current",on?"true":"false");
-      p.style.background=on?"var(--cf7ecec)":"var(--cfbfaf6)";p.style.borderColor=on?"var(--c8a4848)":"var(--c1e1e1e)";p.style.boxShadow=on?"4px 4px 0 var(--c8a4848)":"none"});
+      p.style.background=on?"var(--rose-soft)":"var(--card)";p.style.borderColor=on?"var(--rose-deep)":"var(--ink)";p.style.boxShadow=on?"4px 4px 0 var(--rose-deep)":"none"});
   }
   picks.forEach(function(p){p.addEventListener("click",function(e){e.preventDefault();showTrail(p.dataset.pick);
     if(history.replaceState)history.replaceState(null,"","#trail-"+p.dataset.pick)})});
@@ -249,7 +249,7 @@ if(page!=="glossary"){
   });
 } else {
   var m=metGet(), secs=$$("main section[id^='g']").filter(function(s){return /^g\d$/.test(s.id)});
-  var COL=["var(--c8f80a8)","var(--ca89660)","var(--cb07070)","var(--c83996f)"], INK=["var(--c5d4f78)","var(--c6f5f2c)","var(--c8a4848)","var(--c4d5f3e)"];
+  var COL=["var(--lilac)","var(--honey)","var(--rose)","var(--sage)"], INK=["var(--lilac-deep)","var(--honey-deep)","var(--rose-deep)","var(--sage-deep)"];
   var rows=secs.map(function(sec,si){
     var dts=$$("dt",sec), n=0, cells="";
     dts.forEach(function(dt){var te=$(".gl-term",dt)||dt, k=gnorm(txt(te)), hit=m[k];if(hit)n++;

@@ -3,3 +3,7 @@
 archive/
 # glossary page, kept locally only
 glossary.html
+
+# Eleventy build output and installed packages
+_site/
+node_modules/
