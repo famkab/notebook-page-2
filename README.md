@@ -8,6 +8,18 @@ Built with [Eleventy](https://www.11ty.dev/). GitHub Actions builds the site and
 2. In this folder, run `npm install` (once, and again after `package.json` changes).
 3. Run `npm start` and open http://localhost:8080.
 
+## Checks
+
+GitHub Actions builds the site and runs three checks on every push. On `main` a failing check stops the deploy, so the live site only changes when all three pass.
+
+| Check | Command | What it looks at |
+|---|---|---|
+| HTML | `npm run check:html` | Valid markup and ARIA, with the rules in `.htmlvalidate.json` |
+| Links | `npm run check:links` | Every internal link, `#anchor`, image, script, stylesheet and font resolves |
+| Accessibility | `npm run check:a11y` | axe-core, WCAG 2.1 A and AA, every page in day and night mode. Serious and critical findings fail; others are listed |
+
+To run them on your computer: `npm run build`, then `npm run check`. The accessibility check uses Chrome.
+
 ## Where things live
 
 - Pages: the `.html` files at the top level. Each keeps its address, so `beeline.html` publishes as `beeline.html`. A page starts with front matter (title, description, paper, header, footer, page styles) and then holds only its own content.
@@ -16,7 +28,7 @@ Built with [Eleventy](https://www.11ty.dev/). GitHub Actions builds the site and
 - Pages menu order: `_data/pages.json`. Add a new page there to list it.
 - Projects: `_data/projects.json` holds each project's number, organisation, pages, tone, role and status. Project pages point at it with `project:` in their front matter, and the header chip, header status, footer status and homepage badge all read from it. To change a status, edit it there.
 - Shared look and behaviour: `assets/notebook.css` and `assets/notebook.js`.
-- Images and fonts: `assets/`.
+- Images: `assets/img/`. Fonts: `assets/fonts/` (Newsreader, Silkscreen, Figtree, self-hosted from Fontsource under the SIL Open Font License) and `assets/excalifont.woff2`. Every page preloads Newsreader and Silkscreen.
 - Build settings: `eleventy.config.js`.
 - `archive/` and `glossary.html` stay on this computer only.
 

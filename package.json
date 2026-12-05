@@ -5,9 +5,16 @@
   "description": "Fatima Abid's portfolio, built with Eleventy",
   "scripts": {
     "start": "eleventy --serve",
-    "build": "eleventy"
+    "build": "eleventy",
+    "check:html": "html-validate \"_site/*.html\"",
+    "check:links": "node tools/check-links.mjs",
+    "check:a11y": "node tools/check-a11y.mjs",
+    "check": "npm run check:html && npm run check:links && npm run check:a11y"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8"
+    "@11ty/eleventy": "^3.1.8",
+    "axe-core": "^4.14.1",
+    "html-validate": "^9.7.2",
+    "playwright-core": "^1.65.2"
   }
 }

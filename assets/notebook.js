@@ -67,7 +67,7 @@ function hotspots(svg,list,opts){
   }
   marks.forEach(function(m,j){
     m.g.classList.add("nb-hot"); m.g.setAttribute("tabindex","0"); m.g.setAttribute("role","button");
-    m.g.setAttribute("aria-label",(items[j].querySelector("b")||items[j]).textContent.trim());
+    var num=(m.g.textContent||"").trim(), what=(items[j].querySelector("b")||items[j]).textContent.trim(); m.g.setAttribute("aria-label",(num?num+". ":"")+what);
     m.g.addEventListener("click",function(){sel(j)});
     m.g.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();sel(j)}});
   });
