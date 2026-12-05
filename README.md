@@ -14,6 +14,7 @@ Built with [Eleventy](https://www.11ty.dev/). GitHub Actions builds the site and
 - Page shell: `_includes/layouts/notebook.njk` builds the head, the sheet, the header, the footer and the Pages menu around every page.
 - Header, footer and Pages menu: `_includes/partials/`. The header and footer read the `header:` and `footer:` fields in each page's front matter. `tone` is one of `sage`, `lilac`, `honey`, `rose` or `slate`.
 - Pages menu order: `_data/pages.json`. Add a new page there to list it.
+- Projects: `_data/projects.json` holds each project's number, organisation, pages, tone, role and status. Project pages point at it with `project:` in their front matter, and the header chip, header status, footer status and homepage badge all read from it. To change a status, edit it there.
 - Shared look and behaviour: `assets/notebook.css` and `assets/notebook.js`.
 - Images and fonts: `assets/`.
 - Build settings: `eleventy.config.js`.

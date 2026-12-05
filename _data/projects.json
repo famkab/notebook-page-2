@@ -1,0 +1,45 @@
+{
+  "beeline": {
+    "number": "01",
+    "name": "Beeline",
+    "org": "GMCA",
+    "orgLong": "GREATER MANCHESTER COMBINED AUTHORITY",
+    "pages": "3–8",
+    "tone": "honey",
+    "role": "Programme Manager and Product Design Lead, Beeline",
+    "dates": "2026 – present",
+    "status": {
+      "state": "live",
+      "header": "LIVE · PHASE 2 IN PROGRESS",
+      "footer": "LIVE SINCE JULY 2026",
+      "card": "LIVE · PHASE 2"
+    }
+  },
+  "learning-meter": {
+    "number": "02",
+    "name": "Learning Meter",
+    "org": "KIDS&amp;US",
+    "orgLong": "KIDS&amp;US",
+    "pages": "9–14",
+    "tone": "sage",
+    "status": { "state": "complete", "footer": "PROJECT COMPLETE", "card": "COMPLETE" }
+  },
+  "jump-math": {
+    "number": "03",
+    "name": "JUMP Math Lab",
+    "org": "JUMP MATH",
+    "orgLong": "JUMP MATH",
+    "pages": "15–18",
+    "tone": "lilac",
+    "status": { "state": "complete", "footer": "PROJECT COMPLETE", "card": "COMPLETE" }
+  },
+  "sugar": {
+    "number": "04",
+    "name": "The Artificial Leaf",
+    "org": "SUGAR GLOBAL NETWORK",
+    "orgLong": "SUGAR GLOBAL NETWORK, NICE",
+    "pages": "19–21",
+    "tone": "rose",
+    "status": { "state": "complete", "footer": "PROJECT COMPLETE", "card": "COMPLETE" }
+  }
+}

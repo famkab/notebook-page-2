@@ -38,6 +38,8 @@ html[data-theme="dark"] body{background:var(--paper)}
 /* Layout */
 .block{display:block}.border-box{box-sizing:border-box}.col{flex-direction:column}.flex{display:flex}.flex-1{flex:1}.flex-none{flex:0 0 auto}.gap-2{gap:2px}.gap-3{gap:3px}.gap-4{gap:4px}.gap-5{gap:5px}.gap-6{gap:6px}.gap-8{gap:8px}.gap-10{gap:10px}.gap-12{gap:12px}.gap-14{gap:14px}.gap-16{gap:16px}.gap-18{gap:18px}.gap-20{gap:20px}.gap-22{gap:22px}.gap-24{gap:24px}.gap-26{gap:26px}.gap-28{gap:28px}.gap-32{gap:32px}.grid{display:grid}.h-auto{height:auto}.inline-flex{display:inline-flex}.items-baseline{align-items:baseline}.items-center{align-items:center}.items-end{align-items:flex-end}.items-start{align-items:flex-start}.justify-between{justify-content:space-between}.justify-center{justify-content:center}.justify-end{justify-content:flex-end}.list-none{list-style:none}.m-0{margin:0}.mt-auto{margin-top:auto}.p-0{padding:0}.relative{position:relative}.w-full{width:100%}.wrap{flex-wrap:wrap}
 /* ---------- end utilities ---------- */
+.nb-badge{font:400 10px/1 Silkscreen,monospace;letter-spacing:.06em;padding:4px 6px;border:1.5px solid var(--ink)}
+.nb-badge--live{background:var(--ink);color:var(--paper)}
 html[data-ink="black"] main{filter:grayscale(1)}
 .nb-dock{position:fixed;right:16px;bottom:16px;z-index:60;display:flex;gap:8px}
 .nb-dock button,.nb-pop button,.nb-seg button{font:400 11px/1 Silkscreen,monospace;letter-spacing:.06em;color:var(--ink);background:var(--card);border:2px solid var(--ink);min-height:44px;padding:0 12px;cursor:pointer}

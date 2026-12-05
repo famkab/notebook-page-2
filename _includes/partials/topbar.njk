@@ -1,6 +1,7 @@
 <header class="nb-top{% if header.tone %} tone-{{ header.tone }}{% endif %}{% if header.dashed %} nb-top--dashed{% endif %}">
 <a class="nb-top__back" href="{{ header.back.href }}">{{ header.back.label | safe }}</a>
-<span class="nb-chip{% if header.chip.ink %} nb-chip--ink{% endif %}{% if header.chip.dot %} nb-chip--dot{% endif %}">{{ header.chip.text | safe }}</span>
+{%- set proj = projects[project] if project else null %}
+<span class="nb-chip{% if header.chip.ink %} nb-chip--ink{% endif %}{% if header.chip.dot %} nb-chip--dot{% endif %}">{% if proj %}PROJECT {{ proj.number }} · {{ proj.org | safe }} · P. {{ proj.pages }}{% else %}{{ header.chip.text | safe }}{% endif %}</span>
 {%- if header.progress %}
 {%- set bar %}<span aria-hidden="true" class="nb-progress">{% for i in range(0, header.progress.total) %}<span class="{{ 'on' if i < header.progress.done else 'off' }}"></span>{% endfor %}</span>{% endset %}
 {%- if header.progress.label %}
@@ -9,6 +10,6 @@
 {{ bar | safe }}
 {%- endif %}
 {%- else %}
-<span>{{ header.status | safe }}</span>
+<span>{{ (proj.status.header if proj and proj.status.header else header.status) | safe }}</span>
 {%- endif %}
 </header>
