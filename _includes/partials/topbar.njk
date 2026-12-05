@@ -1,0 +1,14 @@
+<header class="nb-top{% if header.tone %} tone-{{ header.tone }}{% endif %}{% if header.dashed %} nb-top--dashed{% endif %}">
+<a class="nb-top__back" href="{{ header.back.href }}">{{ header.back.label | safe }}</a>
+<span class="nb-chip{% if header.chip.ink %} nb-chip--ink{% endif %}{% if header.chip.dot %} nb-chip--dot{% endif %}">{{ header.chip.text | safe }}</span>
+{%- if header.progress %}
+{%- set bar %}<span aria-hidden="true" class="nb-progress">{% for i in range(0, header.progress.total) %}<span class="{{ 'on' if i < header.progress.done else 'off' }}"></span>{% endfor %}</span>{% endset %}
+{%- if header.progress.label %}
+<span class="nb-checkpoints">{{ header.progress.label }} {{ bar | safe }} {{ header.progress.done }}/{{ header.progress.total }}</span>
+{%- else %}
+{{ bar | safe }}
+{%- endif %}
+{%- else %}
+<span>{{ header.status | safe }}</span>
+{%- endif %}
+</header>

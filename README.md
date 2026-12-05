@@ -10,7 +10,10 @@ Built with [Eleventy](https://www.11ty.dev/). GitHub Actions builds the site and
 
 ## Where things live
 
-- Pages: the `.html` files at the top level. Each keeps its address, so `beeline.html` publishes as `beeline.html`.
+- Pages: the `.html` files at the top level. Each keeps its address, so `beeline.html` publishes as `beeline.html`. A page starts with front matter (title, description, paper, header, footer, page styles) and then holds only its own content.
+- Page shell: `_includes/layouts/notebook.njk` builds the head, the sheet, the header, the footer and the Pages menu around every page.
+- Header, footer and Pages menu: `_includes/partials/`. The header and footer read the `header:` and `footer:` fields in each page's front matter. `tone` is one of `sage`, `lilac`, `honey`, `rose` or `slate`.
+- Pages menu order: `_data/pages.json`. Add a new page there to list it.
 - Shared look and behaviour: `assets/notebook.css` and `assets/notebook.js`.
 - Images and fonts: `assets/`.
 - Build settings: `eleventy.config.js`.
@@ -32,3 +35,21 @@ Defined once in `assets/notebook.css`, with light, dark and figure-keep (`data-k
 | Slate | `slate` · `blue` · `teal` · `slate-tint` · `slate-tint-2` · `slate-soft` |
 
 `deep` is for text on a tint, the plain name is the accent itself, and `tint` and `soft` are backgrounds.
+
+## Classes for page content
+
+Page content uses small classes built on the tokens, so `class="mono fs-10 ls-06 c-muted"` replaces a long `style` attribute. They live in the utilities block of `assets/notebook.css`.
+
+| Family | Classes | Sets |
+|---|---|---|
+| Typeface | `mono` · `hand` | Silkscreen · Excalifont. Body text is Newsreader by default |
+| Size | `fs-8` to `fs-36` | font size in px |
+| Spacing and leading | `ls-04` `ls-06` `ls-08` · `lh-100` to `lh-160` | letter spacing in hundredths of an em · line height × 100 |
+| Weight and style | `fw-400` `fw-600` · `italic` · `nowrap` · `no-underline` · `ta-left` `ta-center` `ta-right` | |
+| Colour | `c-` + any token, e.g. `c-muted`, `c-honey-deep` | text colour |
+| Layout | `flex` `grid` `block` `inline-flex` · `col` `wrap` · `gap-2` to `gap-32` · `items-start` `items-center` `items-baseline` `items-end` · `justify-center` `justify-between` `justify-end` · `flex-1` `flex-none` | flex and grid |
+| Box | `m-0` `mt-auto` `p-0` `w-full` `h-auto` `relative` `border-box` `list-none` | |
+
+One-off values (a particular width, padding or border) stay in the element's `style` attribute. The app mockups (`data-keep`) and SVG figures keep their own styles, since they show other products.
+
+After adding a class from these families to a page, run `python3 tools/utilcss.py .` to regenerate the block. It writes only the classes the pages use.

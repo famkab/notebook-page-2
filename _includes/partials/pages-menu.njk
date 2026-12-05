@@ -1,0 +1,10 @@
+<div class="nb-dock"><button type="button" id="nbPages" popovertarget="nbPagesNav" aria-expanded="false" aria-controls="nbPagesNav">PAGES</button></div>
+<nav class="nb-pop" id="nbPagesNav" popover aria-label="Notebook pages">
+{%- set here = page.filePathStem | replace('/', '') %}
+{%- for g in pages %}
+<div class="grp">{{ g.group | upper }}</div>
+{%- for p in g.pages %}
+<a href="{{ './' if p.file == 'index.html' else p.file }}"{% if p.file == here + '.html' %} aria-current="page"{% endif %}><small>{{ ('P. ' + p.num) if p.num else '' }}</small><span>{{ p.title }}</span></a>
+{%- endfor %}
+{%- endfor %}
+</nav>

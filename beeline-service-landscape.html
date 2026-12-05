@@ -1,410 +1,396 @@
-<!doctype html>
-<html lang="en-GB">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Beeline · Service landscape · Fatima Abid</title>
-<meta name="description" content="Beeline · Service landscape">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="alternate icon" href="assets/img/favicon-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;family=Silkscreen&amp;display=swap">
-<style>
-body{margin:0;background:var(--paper)}
-a{color:var(--ink)}a:hover{color:var(--lilac-deep)}
-.gl{border-bottom:1.5px dotted var(--lilac-deep);position:relative;cursor:help;outline:none}.gl:focus{background:var(--highlight)}.gl-tip{display:none;position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:260px;max-width:70vw;background:var(--card);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--shadow);padding:10px 12px;font:15px/1.45 Newsreader,Georgia,serif;font-style:normal;font-weight:400;color:var(--ink);text-align:left;white-space:normal;letter-spacing:0}.gl-tip b{display:block;font-family:Silkscreen,monospace;font-weight:400;font-size:11px;letter-spacing:.06em;margin-bottom:4px;color:var(--lilac-deep)}.gl-tip a{display:block;margin-top:6px;font-family:Silkscreen,monospace;font-size:10px;letter-spacing:.06em}.gl:hover .gl-tip,.gl:focus .gl-tip,.gl:focus-within .gl-tip{display:block}.gl sup{font-family:Silkscreen,monospace;font-size:8px;color:var(--lilac-deep);margin-left:1px}
-</style>
-<link rel="stylesheet" href="assets/notebook.css">
-<script src="assets/notebook.js" defer></script>
-</head>
-<body data-page="beeline-service-landscape">
-<main>
-<div style="position: relative; min-height: 100%; box-sizing: border-box; padding: 28px clamp(16px, 4vw, 56px) 64px; font-family: 'Newsreader', Georgia, serif; color: var(--ink); background-color: var(--paper)">
-<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(var(--paper-dot) 1.2px, transparent 1.3px); background-size: 22px 22px"></div>
-<div style="position: relative; max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+---
+layout: layouts/notebook.njk
+title: "Beeline · Service landscape · Fatima Abid"
+description: "Beeline · Service landscape"
+gap: 48
+header:
+  tone: "honey"
+  back:
+    href: "beeline.html"
+    label: "◂ PROJECT 01 · BEELINE"
+  chip:
+    text: "ARTEFACT 1 OF 6"
+  progress:
+    done: 1
+    total: 6
+footer:
+  prev:
+    href: "beeline.html"
+    label: "◂ BACK TO PROJECT 01"
+  next:
+    href: "beeline-problem-model.html"
+    label: "NEXT ARTEFACT · PROBLEM MODEL ▸"
+    tone: "honey"
+pageStyle: |
+  body{margin:0;background:var(--paper)}
+  a{color:var(--ink)}a:hover{color:var(--lilac-deep)}
+  .gl{border-bottom:1.5px dotted var(--lilac-deep);position:relative;cursor:help;outline:none}.gl:focus{background:var(--highlight)}.gl-tip{display:none;position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:260px;max-width:70vw;background:var(--card);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--shadow);padding:10px 12px;font:15px/1.45 Newsreader,Georgia,serif;font-style:normal;font-weight:400;color:var(--ink);text-align:left;white-space:normal;letter-spacing:0}.gl-tip b{display:block;font-family:Silkscreen,monospace;font-weight:400;font-size:11px;letter-spacing:.06em;margin-bottom:4px;color:var(--lilac-deep)}.gl-tip a{display:block;margin-top:6px;font-family:Silkscreen,monospace;font-size:10px;letter-spacing:.06em}.gl:hover .gl-tip,.gl:focus .gl-tip,.gl:focus-within .gl-tip{display:block}.gl sup{font-family:Silkscreen,monospace;font-size:8px;color:var(--lilac-deep);margin-left:1px}
 
-<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; border: 2px solid var(--ink); background: var(--card); padding: 8px 12px; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.06em">
-<a href="beeline.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border: 2px solid var(--ink); text-decoration: none">◂ PROJECT 01 · BEELINE</a>
-<span style="background: var(--honey-soft); border: 2px solid var(--ink); padding: 6px 10px">ARTEFACT 1 OF 6</span>
-<span aria-hidden="true" style="display: flex; gap: 3px"><span style="width: 14px; height: 12px; background: var(--honey); display: block; color: #1e1e1e"></span><span style="width: 14px; height: 12px; box-sizing: border-box; border: 2px solid var(--ink); display: block"></span><span style="width: 14px; height: 12px; box-sizing: border-box; border: 2px solid var(--ink); display: block"></span><span style="width: 14px; height: 12px; box-sizing: border-box; border: 2px solid var(--ink); display: block"></span><span style="width: 14px; height: 12px; box-sizing: border-box; border: 2px solid var(--ink); display: block"></span><span style="width: 14px; height: 12px; box-sizing: border-box; border: 2px solid var(--ink); display: block"></span></span>
-</header>
-
-<section style="display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.08em; color: var(--honey-deep)">PROJECT 01 · ARTEFACT 1</p>
-<h1 style="margin: 0; font-weight: 600; font-size: clamp(44px, 6.4vw, 80px); line-height: 1.02; letter-spacing: -0.02em">Service landscape</h1>
-<p style="margin: 0; font-size: 20px; line-height: 1.55; max-width: 64ch; color: var(--ink-2)">Four bands across the three <span class="gl" tabindex="0">key stages<sup>?</sup><span class="gl-tip" role="tooltip"><b>KEY STAGE</b>The blocks England divides schooling into. Key Stage 3 is roughly ages 11–14, Key Stage 4 is 14–16 and leads to GCSEs, and Key Stage 5 is 16–18.</span></span>: what the system is doing, the young person’s reality, what we build, and where it reaches. Drawn from my own landscape mapping for <span class="gl" tabindex="0">Beeline<sup>?</sup><span class="gl-tip" role="tooltip"><b>BEELINE</b>The Greater Manchester service that helps young people up to 25 explore careers and find a next step.</span></span>.</p>
+---
+<section class="flex col gap-16">
+<p class="m-0 mono fs-12 ls-08 c-honey-deep">PROJECT 01 · ARTEFACT 1</p>
+<h1 class="m-0" style="font-weight: 600; font-size: clamp(44px, 6.4vw, 80px); line-height: 1.02; letter-spacing: -0.02em">Service landscape</h1>
+<p class="m-0 fs-20 lh-155 c-ink-2" style="max-width: 64ch">Four bands across the three <span class="gl" tabindex="0">key stages<sup>?</sup><span class="gl-tip" role="tooltip"><b>KEY STAGE</b>The blocks England divides schooling into. Key Stage 3 is roughly ages 11–14, Key Stage 4 is 14–16 and leads to GCSEs, and Key Stage 5 is 16–18.</span></span>: what the system is doing, the young person’s reality, what we build, and where it reaches. Drawn from my own landscape mapping for <span class="gl" tabindex="0">Beeline<sup>?</sup><span class="gl-tip" role="tooltip"><b>BEELINE</b>The Greater Manchester service that helps young people up to 25 explore careers and find a next step.</span></span>.</p>
 </section>
 
-<section aria-labelledby="sys-h" style="display: flex; flex-direction: column; gap: 14px">
+<section aria-labelledby="sys-h" class="flex col gap-14">
 <h2 id="sys-h" style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 14px; font-weight: 400; letter-spacing: 0.08em">BAND 1 · WHAT THE SYSTEM IS DOING</h2>
 <div style="border: 2px solid var(--ink); background: var(--card); overflow-x: auto">
-<table style="width: 100%; border-collapse: collapse; font-size: 15px; min-width: 760px">
-<thead><tr style="font-family: 'Silkscreen', monospace; font-size: 11px; letter-spacing: 0.05em; text-align: left; border-bottom: 2px solid var(--ink)"><td style="padding: 10px 12px; font-weight: 400; width: 190px"></td><th style="padding: 10px 12px; font-weight: 400">KEY STAGE 3 · YR 7–9</th><th style="padding: 10px 12px; font-weight: 400">KEY STAGE 4 · YR 10–11</th><th style="padding: 10px 12px; font-weight: 400">KEY STAGE 5 · YR 12–13</th></tr></thead>
+<table class="w-full fs-15" style="border-collapse: collapse; min-width: 760px">
+<thead><tr class="mono fs-11 ta-left" style="letter-spacing: 0.05em; border-bottom: 2px solid var(--ink)"><td class="fw-400" style="padding: 10px 12px; width: 190px"></td><th class="fw-400" style="padding: 10px 12px">KEY STAGE 3 · YR 7–9</th><th class="fw-400" style="padding: 10px 12px">KEY STAGE 4 · YR 10–11</th><th class="fw-400" style="padding: 10px 12px">KEY STAGE 5 · YR 12–13</th></tr></thead>
 <tbody>
-<tr style="border-bottom: 1px dashed var(--rule); vertical-align: top"><th scope="row" style="padding: 10px 12px; text-align: left; font-weight: 600">The system</th><td style="padding: 10px 12px">Pressure is low, but the runway to the Year 9 options fork begins.</td><td style="padding: 10px 12px">Post-16 deadlines land while Progress 8 pulls toward academic routes.</td><td style="padding: 10px 12px">Retakes, transition years and high-stakes applications compete for capacity.</td></tr>
-<tr style="border-bottom: 1px dashed var(--rule)"><th scope="row" style="padding: 10px 12px; text-align: left; font-weight: 600">Equalex tier</th><td style="padding: 10px 12px; background: var(--sage-soft)">Introduce &amp; Inspire</td><td style="padding: 10px 12px; background: var(--honey-soft)">Investigate &amp; Explore</td><td style="padding: 10px 12px; background: var(--lilac-soft)">Apply &amp; Demonstrate</td></tr>
-<tr><th scope="row" style="padding: 10px 12px; text-align: left; font-weight: 600">Skills Builder steps</th><td style="padding: 10px 12px">Steps 1–5</td><td style="padding: 10px 12px">Steps 6–10</td><td style="padding: 10px 12px">Steps 11–15</td></tr>
+<tr style="border-bottom: 1px dashed var(--rule); vertical-align: top"><th scope="row" class="ta-left fw-600" style="padding: 10px 12px">The system</th><td style="padding: 10px 12px">Pressure is low, but the runway to the Year 9 options fork begins.</td><td style="padding: 10px 12px">Post-16 deadlines land while Progress 8 pulls toward academic routes.</td><td style="padding: 10px 12px">Retakes, transition years and high-stakes applications compete for capacity.</td></tr>
+<tr style="border-bottom: 1px dashed var(--rule)"><th scope="row" class="ta-left fw-600" style="padding: 10px 12px">Equalex tier</th><td style="padding: 10px 12px; background: var(--sage-soft)">Introduce &amp; Inspire</td><td style="padding: 10px 12px; background: var(--honey-soft)">Investigate &amp; Explore</td><td style="padding: 10px 12px; background: var(--lilac-soft)">Apply &amp; Demonstrate</td></tr>
+<tr><th scope="row" class="ta-left fw-600" style="padding: 10px 12px">Skills Builder steps</th><td style="padding: 10px 12px">Steps 1–5</td><td style="padding: 10px 12px">Steps 6–10</td><td style="padding: 10px 12px">Steps 11–15</td></tr>
 </tbody>
 </table>
 </div>
-<details style="align-self: stretch"><summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border: 2px dashed var(--ink); background: var(--paper-2); font-family: 'Silkscreen', monospace; letter-spacing: 0.06em; font-size: 11px">ROUGH WORK · SKETCHED FIRST · 1 SKETCH ▾</summary><div role="group" aria-label="Rough work" style="margin-top: 12px; align-self: stretch; border: 2px dashed var(--ink); background: var(--paper-2); padding: 18px 20px; display: flex; flex-direction: column; gap: 14px"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap"><span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.08em">ROUGH WORK · SKETCHED FIRST</span><a href="rough-work-beeline.html" style="font-family: 'Silkscreen', monospace; font-size: 11px; letter-spacing: 0.06em; min-height: 24px">FLIP TO THE ROUGH WORK ▸</a></div><div style="display: flex; gap: 22px; overflow-x: auto; padding: 8px 4px 6px"><a href="rough-work-beeline.html#rw1" style="flex: 0 0 auto; width: 170px; text-decoration: none; display: flex; flex-direction: column; gap: 8px"><span style="position: relative; display: block; background: var(--card); border: 1.5px solid var(--rule); padding: 6px; transform: rotate(-0.8deg); box-shadow: 3px 4px 0 rgba(30,30,30,0.12)"><img src="assets/img/bl-landscape-board.png" alt="" style="width: 100%; height: 110px; object-fit: cover; object-position: top left; display: block"></span><span style="font-family: 'Excalifont', cursive; font-size: 15px; line-height: 1.15">The service landscape, whole</span></a></div></div></details></section>
+<details style="align-self: stretch"><summary class="list-none inline-flex items-center gap-8 mono ls-06 fs-11" style="cursor: pointer; min-height: 44px; padding: 0 14px; border: 2px dashed var(--ink); background: var(--paper-2)">ROUGH WORK · SKETCHED FIRST · 1 SKETCH ▾</summary><div role="group" aria-label="Rough work" class="flex col gap-14" style="margin-top: 12px; align-self: stretch; border: 2px dashed var(--ink); background: var(--paper-2); padding: 18px 20px"><div class="flex justify-between items-baseline gap-12 wrap"><span class="mono fs-12 ls-08">ROUGH WORK · SKETCHED FIRST</span><a href="rough-work-beeline.html" class="mono fs-11 ls-06" style="min-height: 24px">FLIP TO THE ROUGH WORK ▸</a></div><div class="flex gap-22" style="overflow-x: auto; padding: 8px 4px 6px"><a href="rough-work-beeline.html#rw1" class="flex-none no-underline flex col gap-8" style="width: 170px"><span class="relative block" style="background: var(--card); border: 1.5px solid var(--rule); padding: 6px; transform: rotate(-0.8deg); box-shadow: 3px 4px 0 rgba(30,30,30,0.12)"><img src="assets/img/bl-landscape-board.png" alt="" class="w-full block" style="height: 110px; object-fit: cover; object-position: top left"></span><span class="hand fs-15 lh-115">The service landscape, whole</span></a></div></div></details></section>
 
-<section aria-labelledby="pc-h" style="border: 2px solid var(--ink); background: var(--card); box-shadow: 8px 8px 0 var(--shadow); padding: 22px; display: flex; flex-direction: column; gap: 16px">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap"><h2 id="pc-h" style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 14px; font-weight: 400; letter-spacing: 0.08em">BAND 2 · THE PRESSURE CURVE</h2><span style="font-family: 'Excalifont', cursive; font-size: 16px; color: var(--muted)">how much is being decided, and how hard it is to undo</span></div>
+<section aria-labelledby="pc-h" class="flex col gap-16" style="border: 2px solid var(--ink); background: var(--card); box-shadow: 8px 8px 0 var(--shadow); padding: 22px">
+<div class="flex justify-between items-baseline gap-12 wrap"><h2 id="pc-h" style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 14px; font-weight: 400; letter-spacing: 0.08em">BAND 2 · THE PRESSURE CURVE</h2><span class="hand fs-16 c-muted">how much is being decided, and how hard it is to undo</span></div>
 <div style="overflow-x: auto"><div style="min-width: 640px"><svg viewBox="0 0 1000 320" role="img" aria-label="Pressure on a young person across Key Stages 3 to 5" style="width: 100%; height: auto; display: block"><line x1="60" y1="18" x2="60" y2="284" stroke="#c9c4b6" stroke-dasharray="0"></line><line x1="360" y1="18" x2="360" y2="284" stroke="#c9c4b6" stroke-dasharray="3 5"></line><line x1="660" y1="18" x2="660" y2="284" stroke="#c9c4b6" stroke-dasharray="3 5"></line><line x1="960" y1="18" x2="960" y2="284" stroke="#c9c4b6" stroke-dasharray="0"></line><text x="210" y="308" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="14" fill="#1e1e1e">Key Stage 3 — Yr 7–9</text><text x="510" y="308" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="14" fill="#1e1e1e">Key Stage 4 — Yr 10–11</text><text x="810" y="308" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="14" fill="#1e1e1e">Key Stage 5 — Yr 12–13</text><path d="M114.0,200.9 L384.0,155.8 L510.0,91.1 L627.0,185.2 L708.0,146.0 L798.0,102.9" fill="none" stroke="#1e1e1e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"></path><path d="M798.0,102.9 L870.0,75.4 L933.0,165.6" fill="none" stroke="#b07070" stroke-width="2.5" stroke-dasharray="9 6" stroke-linecap="round"></path><text x="897.0" y="57.80000000000001" font-family="'Excalifont', cursive" font-size="17" fill="#8a4848">NEET</text><circle cx="114.0" cy="200.9" r="11" fill="#fbfaf6" stroke="#1e1e1e" stroke-width="2.5"></circle><text x="114.0" y="204.9" text-anchor="middle" font-family="Silkscreen, monospace" font-size="10" fill="#1e1e1e">1</text><text x="114.0" y="182.9" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="13" fill="#1e1e1e"><tspan x="114.0" dy="0">options fork</tspan></text><circle cx="384.0" cy="155.8" r="11" fill="#fbfaf6" stroke="#1e1e1e" stroke-width="2.5"></circle><text x="384.0" y="159.8" text-anchor="middle" font-family="Silkscreen, monospace" font-size="10" fill="#1e1e1e">2</text><text x="384.0" y="137.8" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="13" fill="#1e1e1e"><tspan x="384.0" dy="0">mocks</tspan></text><circle cx="510.0" cy="91.1" r="11" fill="#e9dda8" stroke="#1e1e1e" stroke-width="2.5"></circle><text x="510.0" y="95.1" text-anchor="middle" font-family="Silkscreen, monospace" font-size="10" fill="#1e1e1e">3</text><text x="510.0" y="73.1" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="13" fill="#1e1e1e"><tspan x="510.0" dy="0">deadlines</tspan></text><circle cx="627.0" cy="185.2" r="11" fill="#fbfaf6" stroke="#1e1e1e" stroke-width="2.5"></circle><text x="627.0" y="189.2" text-anchor="middle" font-family="Silkscreen, monospace" font-size="10" fill="#1e1e1e">4</text><text x="627.0" y="209.2" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="13" fill="#1e1e1e"><tspan x="627.0" dy="0">summer gap</tspan></text><circle cx="708.0" cy="146.0" r="11" fill="#fbfaf6" stroke="#1e1e1e" stroke-width="2.5"></circle><text x="708.0" y="150.0" text-anchor="middle" font-family="Silkscreen, monospace" font-size="10" fill="#1e1e1e">5</text><text x="708.0" y="128.0" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="13" fill="#1e1e1e"><tspan x="708.0" dy="0">re-sit</tspan></text><circle cx="798.0" cy="102.9" r="11" fill="#fbfaf6" stroke="#1e1e1e" stroke-width="2.5"></circle><text x="798.0" y="106.9" text-anchor="middle" font-family="Silkscreen, monospace" font-size="10" fill="#1e1e1e">6</text><text x="798.0" y="126.9" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="13" fill="#1e1e1e"><tspan x="798.0" dy="0">UCAS /</tspan><tspan x="798.0" dy="15">apprenticeships</tspan></text><circle cx="870.0" cy="75.4" r="11" fill="#fbfaf6" stroke="#b07070" stroke-width="2.5"></circle><text x="870.0" y="79.4" text-anchor="middle" font-family="Silkscreen, monospace" font-size="10" fill="#1e1e1e">7</text><text x="870.0" y="57.4" text-anchor="middle" font-family="Newsreader, Georgia, serif" font-size="13" fill="#1e1e1e"><tspan x="870.0" dy="0">RON</tspan></text><circle cx="933.0" cy="165.6" r="11" fill="#fbfaf6" stroke="#1e1e1e" stroke-width="2.5"></circle><text x="933.0" y="169.6" text-anchor="middle" font-family="Silkscreen, monospace" font-size="10" fill="#1e1e1e">8</text><text x="943.0" y="189.6" text-anchor="end" font-family="Newsreader, Georgia, serif" font-size="13" fill="#1e1e1e"><tspan x="943.0" dy="0">destination</tspan></text></svg></div></div>
-<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 24px"><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 9px; box-sizing: border-box">1</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">KS3 · EVIDENCED</span><b style="font-size: 16px">Year 9 options fork</b><span style="font-size: 15px; line-height: 1.5; color: var(--ink-2)">Subjects are chosen before most young people have met the jobs they lead to. Little feels decided, but the runway has started.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 9px; box-sizing: border-box">2</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">KS4 · EVIDENCED</span><b style="font-size: 16px">Mock exams</b><span style="font-size: 15px; line-height: 1.5; color: var(--ink-2)">Predicted grades start deciding what a young person can apply for.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 9px; box-sizing: border-box">3</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">KS4 · EVIDENCED</span><b style="font-size: 16px">Post-16 deadlines</b><span style="font-size: 15px; line-height: 1.5; color: var(--ink-2)">Applications land while Progress 8 pulls schools toward academic routes. The highest-pressure point in the map.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 9px; box-sizing: border-box">4</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">KS4 · EVIDENCED</span><b style="font-size: 16px">The summer gap</b><span style="font-size: 15px; line-height: 1.5; color: var(--ink-2)">Results, then a gap with no one holding the thread. The September Guarantee sits here as a local authority duty.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 9px; box-sizing: border-box">5</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">KS5 · EVIDENCED</span><b style="font-size: 16px">Maths and English re-sits</b><span style="font-size: 15px; line-height: 1.5; color: var(--ink-2)">Level 2 maths and English become a condition of funding for continued study.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 9px; box-sizing: border-box">6</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">KS5 · EVIDENCED</span><b style="font-size: 16px"><span class="gl" tabindex="0">UCAS<sup>?</sup><span class="gl-tip" role="tooltip"><b>UCAS</b>The Universities and Colleges Admissions Service, the single system through which people apply to UK universities.</span></span> and <span class="gl" tabindex="0">apprenticeship<sup>?</sup><span class="gl-tip" role="tooltip"><b>APPRENTICESHIP</b>A paid job with training built in, leading to a recognised qualification. An alternative to full-time study after 16 or 18.</span></span> window</b><span style="font-size: 15px; line-height: 1.5; color: var(--ink-2)">High-stakes applications compete for the same capacity as transition years and retakes.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--rose); display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 9px; box-sizing: border-box">7</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">KS5 · INFERRED, NEEDS CONFIRMING</span><b style="font-size: 16px">Risk of <span class="gl" tabindex="0">NEET<sup>?</sup><span class="gl-tip" role="tooltip"><b>NEET</b>Not in education, employment or training. The UK term for a young person who has left school and has none of the three.</span></span></b><span style="font-size: 15px; line-height: 1.5; color: var(--ink-2)">Where a young person falls out with nothing to fall back on. Drawn as inferred: the data to confirm it sits in Compass+ and local authority returns.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink); display: flex; align-items: center; justify-content: center; font-family: 'Silkscreen', monospace; font-size: 9px; box-sizing: border-box">8</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">KS5 · EVIDENCED</span><b style="font-size: 16px"><span class="gl" tabindex="0">Destination<sup>?</sup><span class="gl-tip" role="tooltip"><b>DESTINATION</b>Where a young person goes after finishing a key stage: a course, an apprenticeship, a job, or none of them. Schools report it.</span></span></b><span style="font-size: 15px; line-height: 1.5; color: var(--ink-2)">Where they land, recorded after the fact through local authority returns.</span></span></li></ol>
-<p style="margin: 0; font-size: 15px; line-height: 1.55; color: var(--ink-2)">Post-16 deadlines are the highest-pressure point in the map. Risk of NEET is drawn as inferred: the data to confirm it sits in Compass+ and local authority returns.</p>
-<p style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">KEY · — = EVIDENCED · <span style="color: var(--rose-deep)">- - - = INFERRED</span> · <span style="background: var(--highlight)">●</span> = HIGHEST PRESSURE</p>
+<ol class="list-none m-0 p-0 grid" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 0 24px"><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span class="flex items-center justify-center mono fs-9 border-box" style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink)">1</span><span class="flex col gap-2"><span class="mono fs-10 ls-06 c-muted">KS3 · EVIDENCED</span><b class="fs-16">Year 9 options fork</b><span class="fs-15 lh-150 c-ink-2">Subjects are chosen before most young people have met the jobs they lead to. Little feels decided, but the runway has started.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span class="flex items-center justify-center mono fs-9 border-box" style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink)">2</span><span class="flex col gap-2"><span class="mono fs-10 ls-06 c-muted">KS4 · EVIDENCED</span><b class="fs-16">Mock exams</b><span class="fs-15 lh-150 c-ink-2">Predicted grades start deciding what a young person can apply for.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span class="flex items-center justify-center mono fs-9 border-box" style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink)">3</span><span class="flex col gap-2"><span class="mono fs-10 ls-06 c-muted">KS4 · EVIDENCED</span><b class="fs-16">Post-16 deadlines</b><span class="fs-15 lh-150 c-ink-2">Applications land while Progress 8 pulls schools toward academic routes. The highest-pressure point in the map.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span class="flex items-center justify-center mono fs-9 border-box" style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink)">4</span><span class="flex col gap-2"><span class="mono fs-10 ls-06 c-muted">KS4 · EVIDENCED</span><b class="fs-16">The summer gap</b><span class="fs-15 lh-150 c-ink-2">Results, then a gap with no one holding the thread. The September Guarantee sits here as a local authority duty.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span class="flex items-center justify-center mono fs-9 border-box" style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink)">5</span><span class="flex col gap-2"><span class="mono fs-10 ls-06 c-muted">KS5 · EVIDENCED</span><b class="fs-16">Maths and English re-sits</b><span class="fs-15 lh-150 c-ink-2">Level 2 maths and English become a condition of funding for continued study.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span class="flex items-center justify-center mono fs-9 border-box" style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink)">6</span><span class="flex col gap-2"><span class="mono fs-10 ls-06 c-muted">KS5 · EVIDENCED</span><b class="fs-16"><span class="gl" tabindex="0">UCAS<sup>?</sup><span class="gl-tip" role="tooltip"><b>UCAS</b>The Universities and Colleges Admissions Service, the single system through which people apply to UK universities.</span></span> and <span class="gl" tabindex="0">apprenticeship<sup>?</sup><span class="gl-tip" role="tooltip"><b>APPRENTICESHIP</b>A paid job with training built in, leading to a recognised qualification. An alternative to full-time study after 16 or 18.</span></span> window</b><span class="fs-15 lh-150 c-ink-2">High-stakes applications compete for the same capacity as transition years and retakes.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span class="flex items-center justify-center mono fs-9 border-box" style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--rose)">7</span><span class="flex col gap-2"><span class="mono fs-10 ls-06 c-muted">KS5 · INFERRED, NEEDS CONFIRMING</span><b class="fs-16">Risk of <span class="gl" tabindex="0">NEET<sup>?</sup><span class="gl-tip" role="tooltip"><b>NEET</b>Not in education, employment or training. The UK term for a young person who has left school and has none of the three.</span></span></b><span class="fs-15 lh-150 c-ink-2">Where a young person falls out with nothing to fall back on. Drawn as inferred: the data to confirm it sits in Compass+ and local authority returns.</span></span></li><li style="display: grid; grid-template-columns: 28px minmax(0,1fr); gap: 10px; padding: 8px 0; border-bottom: 1px dashed var(--rule)"><span class="flex items-center justify-center mono fs-9 border-box" style="width: 22px; height: 22px; border-radius: 50%; border: 2px solid var(--ink)">8</span><span class="flex col gap-2"><span class="mono fs-10 ls-06 c-muted">KS5 · EVIDENCED</span><b class="fs-16"><span class="gl" tabindex="0">Destination<sup>?</sup><span class="gl-tip" role="tooltip"><b>DESTINATION</b>Where a young person goes after finishing a key stage: a course, an apprenticeship, a job, or none of them. Schools report it.</span></span></b><span class="fs-15 lh-150 c-ink-2">Where they land, recorded after the fact through local authority returns.</span></span></li></ol>
+<p class="m-0 fs-15 lh-155 c-ink-2">Post-16 deadlines are the highest-pressure point in the map. Risk of NEET is drawn as inferred: the data to confirm it sits in Compass+ and local authority returns.</p>
+<p class="m-0 mono fs-10 ls-06 c-muted">KEY · — = EVIDENCED · <span class="c-rose-deep">- - - = INFERRED</span> · <span style="background: var(--highlight)">●</span> = HIGHEST PRESSURE</p>
 
 </section>
 
-<section aria-labelledby="bar-h" style="display: flex; flex-direction: column; gap: 14px">
+<section aria-labelledby="bar-h" class="flex col gap-14">
 <h2 id="bar-h" style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 14px; font-weight: 400; letter-spacing: 0.08em">THE YOUNG PERSON’S REALITY · SIX BARRIERS</h2>
 <div style="border: 2px solid var(--ink); background: var(--card); overflow-x: auto">
-<table style="width: 100%; border-collapse: collapse; font-size: 15px; min-width: 760px">
-<thead><tr style="font-family: 'Silkscreen', monospace; font-size: 11px; letter-spacing: 0.05em; text-align: left; border-bottom: 2px solid var(--ink)"><th style="padding: 10px 12px; font-weight: 400">BARRIER, IN THEIR WORDS</th><th style="padding: 10px 12px; font-weight: 400; text-align: center; width: 70px">KS3</th><th style="padding: 10px 12px; font-weight: 400; text-align: center; width: 70px">KS4</th><th style="padding: 10px 12px; font-weight: 400; text-align: center; width: 70px">KS5</th><th style="padding: 10px 12px; font-weight: 400; width: 220px">TAG</th></tr></thead>
+<table class="w-full fs-15" style="border-collapse: collapse; min-width: 760px">
+<thead><tr class="mono fs-11 ta-left" style="letter-spacing: 0.05em; border-bottom: 2px solid var(--ink)"><th class="fw-400" style="padding: 10px 12px">BARRIER, IN THEIR WORDS</th><th class="fw-400 ta-center" style="padding: 10px 12px; width: 70px">KS3</th><th class="fw-400 ta-center" style="padding: 10px 12px; width: 70px">KS4</th><th class="fw-400 ta-center" style="padding: 10px 12px; width: 70px">KS5</th><th class="fw-400" style="padding: 10px 12px; width: 220px">TAG</th></tr></thead>
 <tbody>
-<tr style="border-bottom: 1px dashed var(--rule)"><td style="padding: 10px 12px"><b>“It’s not for people like me”</b><br><span style="color: var(--muted)">Gender, class, “I’m not a builder”</span></td><td style="text-align: center">■</td><td style="text-align: center">■</td><td style="text-align: center">■</td><td style="padding: 10px 12px; color: var(--lilac-deep)">voice louder than theirs</td></tr>
-<tr style="border-bottom: 1px dashed var(--rule)"><td style="padding: 10px 12px"><b>“I can’t see the link”</b><br><span style="color: var(--muted)">Subjects to real jobs</span></td><td style="text-align: center">■</td><td style="text-align: center">■</td><td style="text-align: center; color: var(--rule)">□</td><td style="padding: 10px 12px"></td></tr>
-<tr style="border-bottom: 1px dashed var(--rule)"><td style="padding: 10px 12px"><b>“I’ll play it safe”</b><br><span style="color: var(--muted)">Peer copying, fear of visible failure</span></td><td style="text-align: center">■</td><td style="text-align: center">■</td><td style="text-align: center; color: var(--rule)">□</td><td style="padding: 10px 12px; color: var(--honey-deep)">too many roads</td></tr>
-<tr style="border-bottom: 1px dashed var(--rule)"><td style="padding: 10px 12px"><b>“Someone else is steering”</b><br><span style="color: var(--muted)">Parents, teachers, outdated advice</span></td><td style="text-align: center; color: var(--rule)">□</td><td style="text-align: center">■</td><td style="text-align: center">■</td><td style="padding: 10px 12px; color: var(--lilac-deep)">voice louder than theirs</td></tr>
-<tr style="border-bottom: 1px dashed var(--rule)"><td style="padding: 10px 12px"><b>“I’m stuck and left behind”</b><br><span style="color: var(--muted)">Re-sits, foundation year, wrong path</span></td><td style="text-align: center; color: var(--rule)">□</td><td style="text-align: center; color: var(--rule)">□</td><td style="text-align: center">■</td><td style="padding: 10px 12px; color: var(--rose-deep)">held in place</td></tr>
-<tr><td style="padding: 10px 12px"><b>“I can’t prove myself”</b><br><span style="color: var(--muted)">Assessment centres, interviews</span></td><td style="text-align: center; color: var(--rule)">□</td><td style="text-align: center">■</td><td style="text-align: center">■</td><td style="padding: 10px 12px; color: var(--rose-deep)">held in place</td></tr>
+<tr style="border-bottom: 1px dashed var(--rule)"><td style="padding: 10px 12px"><b>“It’s not for people like me”</b><br><span class="c-muted">Gender, class, “I’m not a builder”</span></td><td class="ta-center">■</td><td class="ta-center">■</td><td class="ta-center">■</td><td class="c-lilac-deep" style="padding: 10px 12px">voice louder than theirs</td></tr>
+<tr style="border-bottom: 1px dashed var(--rule)"><td style="padding: 10px 12px"><b>“I can’t see the link”</b><br><span class="c-muted">Subjects to real jobs</span></td><td class="ta-center">■</td><td class="ta-center">■</td><td class="ta-center c-rule">□</td><td style="padding: 10px 12px"></td></tr>
+<tr style="border-bottom: 1px dashed var(--rule)"><td style="padding: 10px 12px"><b>“I’ll play it safe”</b><br><span class="c-muted">Peer copying, fear of visible failure</span></td><td class="ta-center">■</td><td class="ta-center">■</td><td class="ta-center c-rule">□</td><td class="c-honey-deep" style="padding: 10px 12px">too many roads</td></tr>
+<tr style="border-bottom: 1px dashed var(--rule)"><td style="padding: 10px 12px"><b>“Someone else is steering”</b><br><span class="c-muted">Parents, teachers, outdated advice</span></td><td class="ta-center c-rule">□</td><td class="ta-center">■</td><td class="ta-center">■</td><td class="c-lilac-deep" style="padding: 10px 12px">voice louder than theirs</td></tr>
+<tr style="border-bottom: 1px dashed var(--rule)"><td style="padding: 10px 12px"><b>“I’m stuck and left behind”</b><br><span class="c-muted">Re-sits, foundation year, wrong path</span></td><td class="ta-center c-rule">□</td><td class="ta-center c-rule">□</td><td class="ta-center">■</td><td class="c-rose-deep" style="padding: 10px 12px">held in place</td></tr>
+<tr><td style="padding: 10px 12px"><b>“I can’t prove myself”</b><br><span class="c-muted">Assessment centres, interviews</span></td><td class="ta-center c-rule">□</td><td class="ta-center">■</td><td class="ta-center">■</td><td class="c-rose-deep" style="padding: 10px 12px">held in place</td></tr>
 </tbody>
 </table>
 </div>
 </section>
 
-<section aria-labelledby="build-h" style="display: flex; flex-direction: column; gap: 14px">
+<section aria-labelledby="build-h" class="flex col gap-14">
 <h2 id="build-h" style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 14px; font-weight: 400; letter-spacing: 0.08em">BAND 3 · WHAT WE BUILD</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 12px">
-<div style="border: 2px solid var(--ink); background: var(--card); padding: 14px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em">KS3</span><span style="font-size: 15px; background: var(--sage-soft); border: 1.5px solid var(--sage); padding: 4px 8px">Discovery Game v1 · live</span><span style="font-size: 15px; background: var(--sage-soft); border: 1.5px solid var(--sage); padding: 4px 8px">Discovery Quiz v1 · live</span><span style="font-size: 15px; background: var(--sage-soft); border: 1.5px solid var(--sage); padding: 4px 8px">Next Steps Guide v1 · live</span></div>
-<div style="border: 2px solid var(--ink); background: var(--card); padding: 14px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em">KS4</span><span style="font-size: 15px; border: 1.5px dashed var(--muted); padding: 4px 8px">Discovery Quiz v2 · next</span><span style="font-size: 15px; border: 1.5px dashed var(--muted); padding: 4px 8px">Build Your Future v1 · next</span><span style="font-size: 15px; border: 1.5px dashed var(--muted); padding: 4px 8px">Chatbot, light intro · next</span></div>
-<div style="border: 2px solid var(--ink); background: var(--card); padding: 14px; display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em">KS5</span><span style="font-size: 15px; border: 1.5px dashed var(--muted); padding: 4px 8px">Next Steps Guide v2 · next</span><span style="font-size: 15px; border: 1.5px dashed var(--muted); padding: 4px 8px">The Employer Hub v1 · next</span><span style="font-size: 15px; border: 1.5px dashed var(--muted); padding: 4px 8px">Chatbot · next</span></div>
+<div class="grid gap-12" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr))">
+<div class="flex col gap-8" style="border: 2px solid var(--ink); background: var(--card); padding: 14px"><span class="mono fs-10 ls-06">KS3</span><span class="fs-15" style="background: var(--sage-soft); border: 1.5px solid var(--sage); padding: 4px 8px">Discovery Game v1 · live</span><span class="fs-15" style="background: var(--sage-soft); border: 1.5px solid var(--sage); padding: 4px 8px">Discovery Quiz v1 · live</span><span class="fs-15" style="background: var(--sage-soft); border: 1.5px solid var(--sage); padding: 4px 8px">Next Steps Guide v1 · live</span></div>
+<div class="flex col gap-8" style="border: 2px solid var(--ink); background: var(--card); padding: 14px"><span class="mono fs-10 ls-06">KS4</span><span class="fs-15" style="border: 1.5px dashed var(--muted); padding: 4px 8px">Discovery Quiz v2 · next</span><span class="fs-15" style="border: 1.5px dashed var(--muted); padding: 4px 8px">Build Your Future v1 · next</span><span class="fs-15" style="border: 1.5px dashed var(--muted); padding: 4px 8px">Chatbot, light intro · next</span></div>
+<div class="flex col gap-8" style="border: 2px solid var(--ink); background: var(--card); padding: 14px"><span class="mono fs-10 ls-06">KS5</span><span class="fs-15" style="border: 1.5px dashed var(--muted); padding: 4px 8px">Next Steps Guide v2 · next</span><span class="fs-15" style="border: 1.5px dashed var(--muted); padding: 4px 8px">The Employer Hub v1 · next</span><span class="fs-15" style="border: 1.5px dashed var(--muted); padding: 4px 8px">Chatbot · next</span></div>
 </div>
-<p style="margin: 0; font-size: 15px; color: var(--ink-2)">For the adults around them: a parents and carers support page and Beeline support on <span class="gl" tabindex="0">GMCA<sup>?</sup><span class="gl-tip" role="tooltip"><b>GMCA</b>Greater Manchester Combined Authority, the regional government for Greater Manchester’s ten boroughs.</span></span>, both live.</p>
-<p style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">KEY · <span style="color: var(--sage-deep)">■ = live now</span> · ⬚ = next, not built yet</p>
+<p class="m-0 fs-15 c-ink-2">For the adults around them: a parents and carers support page and Beeline support on <span class="gl" tabindex="0">GMCA<sup>?</sup><span class="gl-tip" role="tooltip"><b>GMCA</b>Greater Manchester Combined Authority, the regional government for Greater Manchester’s ten boroughs.</span></span>, both live.</p>
+<p class="m-0 mono fs-10 ls-06 c-muted">KEY · <span class="c-sage-deep">■ = live now</span> · ⬚ = next, not built yet</p>
 
 </section>
 
-<section aria-labelledby="reach-h" style="display: flex; flex-direction: column; gap: 14px">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap"><h2 id="reach-h" style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 14px; font-weight: 400; letter-spacing: 0.08em">BAND 4 · WHERE IT REACHES</h2><span style="font-family: 'Excalifont', cursive; font-size: 16px; color: var(--muted)">delivery buys reach, channels buy trust</span></div>
+<section aria-labelledby="reach-h" class="flex col gap-14">
+<div class="flex justify-between items-baseline gap-12 wrap"><h2 id="reach-h" style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 14px; font-weight: 400; letter-spacing: 0.08em">BAND 4 · WHERE IT REACHES</h2><span class="hand fs-16 c-muted">delivery buys reach, channels buy trust</span></div>
 <div style="border: 2px solid var(--ink); background: var(--card); overflow-x: auto">
-<div style="min-width: 560px; display: flex; flex-direction: column">
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 2px solid var(--ink); font-family: 'Silkscreen', monospace; font-size: 11px; letter-spacing: 0.05em"><span style="padding: 10px 12px">ROUTE</span><span style="padding: 10px 0; text-align: center">KS3</span><span style="padding: 10px 0; text-align: center">KS4</span><span style="padding: 10px 0; text-align: center">KS5</span></div>
+<div class="flex col" style="min-width: 560px">
+<div class="grid mono fs-11" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 2px solid var(--ink); letter-spacing: 0.05em"><span style="padding: 10px 12px">ROUTE</span><span class="ta-center" style="padding: 10px 0">KS3</span><span class="ta-center" style="padding: 10px 0">KS4</span><span class="ta-center" style="padding: 10px 0">KS5</span></div>
 
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">DELIVERY</span> Mainstream schools</span>
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">DELIVERY</span> Mainstream schools</span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
-
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
 </span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
-
-<span role="img" aria-label="Reaches weakly" style="display: block; width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey); box-sizing: border-box"></span>
-
-</span>
-
-</div>
-
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">DELIVERY</span> Local authority &amp; Connexions</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
 </span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+<span class="flex justify-center" style="padding: 8px 0">
 
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-
-
-<span role="img" aria-label="Not available" style="display: block; width: 26px; height: 14px; border: 1.5px dashed var(--rule); box-sizing: border-box"></span>
-</span>
-
-</div>
-
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">DELIVERY</span> Inclusive SEND provision</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
-
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
-
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-
-<span role="img" aria-label="Reaches weakly" style="display: block; width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey); box-sizing: border-box"></span>
+<span role="img" aria-label="Reaches weakly" class="block border-box" style="width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey)"></span>
 
 </span>
 
 </div>
 
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">DELIVERY</span> PRUs and alternative provision</span>
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">DELIVERY</span> Local authority &amp; Connexions</span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
-
-<span role="img" aria-label="Not available" style="display: block; width: 26px; height: 14px; border: 1.5px dashed var(--rule); box-sizing: border-box"></span>
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-
-<span role="img" aria-label="Reaches weakly" style="display: block; width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey); box-sizing: border-box"></span>
 
 </span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+
+
+<span role="img" aria-label="Not available" class="block border-box" style="width: 26px; height: 14px; border: 1.5px dashed var(--rule)"></span>
+</span>
+
+</div>
+
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">DELIVERY</span> Inclusive SEND provision</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+
+<span role="img" aria-label="Reaches weakly" class="block border-box" style="width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey)"></span>
 
 </span>
 
 </div>
 
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">DELIVERY</span> Care leaver teams</span>
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">DELIVERY</span> PRUs and alternative provision</span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
+<span class="flex justify-center" style="padding: 8px 0">
 
 
-<span role="img" aria-label="Not available" style="display: block; width: 26px; height: 14px; border: 1.5px dashed var(--rule); box-sizing: border-box"></span>
+<span role="img" aria-label="Not available" class="block border-box" style="width: 26px; height: 14px; border: 1.5px dashed var(--rule)"></span>
 </span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
+<span class="flex justify-center" style="padding: 8px 0">
 
-<span role="img" aria-label="Reaches weakly" style="display: block; width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey); box-sizing: border-box"></span>
+<span role="img" aria-label="Reaches weakly" class="block border-box" style="width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey)"></span>
 
 </span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
 </span>
 
 </div>
 
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">CHANNEL</span> Youth Zones</span>
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">DELIVERY</span> Care leaver teams</span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+<span class="flex justify-center" style="padding: 8px 0">
 
+
+<span role="img" aria-label="Not available" class="block border-box" style="width: 26px; height: 14px; border: 1.5px dashed var(--rule)"></span>
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+
+<span role="img" aria-label="Reaches weakly" class="block border-box" style="width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey)"></span>
 
 </span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
-
-<span role="img" aria-label="Reaches weakly" style="display: block; width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey); box-sizing: border-box"></span>
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-
-<span role="img" aria-label="Reaches weakly" style="display: block; width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey); box-sizing: border-box"></span>
-
-</span>
-
-</div>
-
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">CHANNEL</span> Community &amp; sports</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
-
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-
-<span role="img" aria-label="Reaches weakly" style="display: block; width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey); box-sizing: border-box"></span>
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-
-<span role="img" aria-label="Reaches weakly" style="display: block; width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey); box-sizing: border-box"></span>
-
-</span>
-
-</div>
-
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">CHANNEL</span> Libraries</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
-
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-
-<span role="img" aria-label="Reaches weakly" style="display: block; width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey); box-sizing: border-box"></span>
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-
-<span role="img" aria-label="Reaches weakly" style="display: block; width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey); box-sizing: border-box"></span>
-
-</span>
-
-</div>
-
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">CHANNEL</span> Faith groups</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
-
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
-
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
 </span>
 
 </div>
 
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">CHANNEL</span> Refugee groups</span>
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">CHANNEL</span> Youth Zones</span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
-
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
 </span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+<span class="flex justify-center" style="padding: 8px 0">
+
+<span role="img" aria-label="Reaches weakly" class="block border-box" style="width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey)"></span>
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+
+<span role="img" aria-label="Reaches weakly" class="block border-box" style="width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey)"></span>
+
+</span>
+
+</div>
+
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">CHANNEL</span> Community &amp; sports</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+
+<span role="img" aria-label="Reaches weakly" class="block border-box" style="width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey)"></span>
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+
+<span role="img" aria-label="Reaches weakly" class="block border-box" style="width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey)"></span>
+
+</span>
+
+</div>
+
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">CHANNEL</span> Libraries</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+
+<span role="img" aria-label="Reaches weakly" class="block border-box" style="width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey)"></span>
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+
+<span role="img" aria-label="Reaches weakly" class="block border-box" style="width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey)"></span>
+
+</span>
+
+</div>
+
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">CHANNEL</span> Faith groups</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
 </span>
 
 </div>
 
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">CHANNEL</span> Care-experienced groups</span>
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">CHANNEL</span> Refugee groups</span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
-
-<span role="img" aria-label="Reaches weakly" style="display: block; width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey); box-sizing: border-box"></span>
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
 </span>
 
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
 </span>
 
-</div>
-
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">ADULTS</span> Parents &amp; carers</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
-
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
-
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-
-<span role="img" aria-label="Reaches weakly" style="display: block; width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey); box-sizing: border-box"></span>
-
-</span>
-
-</div>
-
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) 80px 80px 80px; align-items: center; border-bottom: 1px dashed var(--rule); font-size: 15px">
-<span style="padding: 8px 12px"><span style="font-family: 'Silkscreen', monospace; font-size: 9px; letter-spacing: 0.05em; color: var(--muted)">ADULTS</span> Electively home educated</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
-
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
-
-
-</span>
-
-<span style="display: flex; justify-content: center; padding: 8px 0">
-<span role="img" aria-label="Reaches well" style="display: block; width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
 </span>
 
 </div>
 
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">CHANNEL</span> Care-experienced groups</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+
+<span role="img" aria-label="Reaches weakly" class="block border-box" style="width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey)"></span>
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+</div>
+
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">ADULTS</span> Parents &amp; carers</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+
+<span role="img" aria-label="Reaches weakly" class="block border-box" style="width: 26px; height: 14px; background: var(--highlight); border: 1.5px solid var(--honey)"></span>
+
+</span>
+
+</div>
+
+<div class="grid items-center fs-15" style="grid-template-columns: minmax(0, 1fr) 80px 80px 80px; border-bottom: 1px dashed var(--rule)">
+<span style="padding: 8px 12px"><span class="mono fs-9 c-muted" style="letter-spacing: 0.05em">ADULTS</span> Electively home educated</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+<span class="flex justify-center" style="padding: 8px 0">
+<span role="img" aria-label="Reaches well" class="block" style="width: 26px; height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+</span>
+
+</div>
+
 </div>
 </div>
-<p style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">KEY · <span style="color: var(--sage-deep)">■ = reaches well</span> · <span style="color: var(--honey-deep)">■ = reaches weakly</span> · ⬚ = not available</p>
+<p class="m-0 mono fs-10 ls-06 c-muted">KEY · <span class="c-sage-deep">■ = reaches well</span> · <span class="c-honey-deep">■ = reaches weakly</span> · ⬚ = not available</p>
 </section>
-
-<footer style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; border-top: 2px solid var(--ink); padding-top: 18px">
-<a href="beeline.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); text-decoration: none; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.06em">◂ BACK TO PROJECT 01</a>
-<a href="beeline-problem-model.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 2px solid var(--ink); background: var(--ink); color: var(--paper); text-decoration: none; font-family: 'Silkscreen', monospace; font-size: 13px; letter-spacing: 0.08em; box-shadow: 4px 4px 0 var(--honey)">NEXT ARTEFACT · PROBLEM MODEL ▸</a>
-</footer>
-
-</div>
-</div>
-</main>
-</body>
-</html>

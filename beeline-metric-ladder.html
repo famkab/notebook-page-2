@@ -1,368 +1,354 @@
-<!doctype html>
-<html lang="en-GB">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Beeline · Metric ladder · Fatima Abid</title>
-<meta name="description" content="Beeline · Metric ladder">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="alternate icon" href="assets/img/favicon-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;family=Silkscreen&amp;display=swap">
-<style>
-body{margin:0;background:var(--paper)}
-a{color:var(--ink)}a:hover{color:var(--lilac-deep)}
-.gl{border-bottom:1.5px dotted var(--lilac-deep);position:relative;cursor:help;outline:none}.gl:focus{background:var(--highlight)}.gl-tip{display:none;position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:260px;max-width:70vw;background:var(--card);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--shadow);padding:10px 12px;font:15px/1.45 Newsreader,Georgia,serif;font-style:normal;font-weight:400;color:var(--ink);text-align:left;white-space:normal;letter-spacing:0}.gl-tip b{display:block;font-family:Silkscreen,monospace;font-weight:400;font-size:11px;letter-spacing:.06em;margin-bottom:4px;color:var(--lilac-deep)}.gl-tip a{display:block;margin-top:6px;font-family:Silkscreen,monospace;font-size:10px;letter-spacing:.06em}.gl:hover .gl-tip,.gl:focus .gl-tip,.gl:focus-within .gl-tip{display:block}.gl sup{font-family:Silkscreen,monospace;font-size:8px;color:var(--lilac-deep);margin-left:1px}
-</style>
-<link rel="stylesheet" href="assets/notebook.css">
-<script src="assets/notebook.js" defer></script>
-</head>
-<body data-page="beeline-metric-ladder">
-<main>
-<div style="position: relative; min-height: 100%; box-sizing: border-box; padding: 28px clamp(16px, 4vw, 56px) 64px; font-family: 'Newsreader', Georgia, serif; color: var(--ink); background-color: var(--paper)">
-<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(var(--paper-dot) 1.2px, transparent 1.3px); background-size: 22px 22px"></div>
-<div style="position: relative; max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+---
+layout: layouts/notebook.njk
+title: "Beeline · Metric ladder · Fatima Abid"
+description: "Beeline · Metric ladder"
+gap: 48
+header:
+  tone: "honey"
+  back:
+    href: "beeline.html"
+    label: "◂ PROJECT 01 · BEELINE"
+  chip:
+    text: "ARTEFACT 4 OF 6"
+  progress:
+    done: 4
+    total: 6
+footer:
+  prev:
+    href: "beeline-decision-trail.html"
+    label: "◂ DECISION TRAIL"
+  next:
+    href: "beeline-experience-curve.html"
+    label: "NEXT ARTEFACT · MVP EXPERIENCE CURVE ▸"
+    tone: "honey"
+pageStyle: |
+  body{margin:0;background:var(--paper)}
+  a{color:var(--ink)}a:hover{color:var(--lilac-deep)}
+  .gl{border-bottom:1.5px dotted var(--lilac-deep);position:relative;cursor:help;outline:none}.gl:focus{background:var(--highlight)}.gl-tip{display:none;position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:260px;max-width:70vw;background:var(--card);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--shadow);padding:10px 12px;font:15px/1.45 Newsreader,Georgia,serif;font-style:normal;font-weight:400;color:var(--ink);text-align:left;white-space:normal;letter-spacing:0}.gl-tip b{display:block;font-family:Silkscreen,monospace;font-weight:400;font-size:11px;letter-spacing:.06em;margin-bottom:4px;color:var(--lilac-deep)}.gl-tip a{display:block;margin-top:6px;font-family:Silkscreen,monospace;font-size:10px;letter-spacing:.06em}.gl:hover .gl-tip,.gl:focus .gl-tip,.gl:focus-within .gl-tip{display:block}.gl sup{font-family:Silkscreen,monospace;font-size:8px;color:var(--lilac-deep);margin-left:1px}
 
-<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; border: 2px solid var(--ink); background: var(--card); padding: 8px 12px; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.06em">
-<a href="beeline.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border: 2px solid var(--ink); text-decoration: none">◂ PROJECT 01 · BEELINE</a>
-<span style="background: var(--honey-soft); border: 2px solid var(--ink); padding: 6px 10px">ARTEFACT 4 OF 6</span>
-<span aria-hidden="true" style="display: flex; gap: 3px"><span style="width: 14px; height: 12px; background: var(--honey); display: block; color: #1e1e1e"></span><span style="width: 14px; height: 12px; background: var(--honey); display: block; color: #1e1e1e"></span><span style="width: 14px; height: 12px; background: var(--honey); display: block; color: #1e1e1e"></span><span style="width: 14px; height: 12px; background: var(--honey); display: block; color: #1e1e1e"></span><span style="width: 14px; height: 12px; box-sizing: border-box; border: 2px solid var(--ink); display: block"></span><span style="width: 14px; height: 12px; box-sizing: border-box; border: 2px solid var(--ink); display: block"></span></span>
-</header>
-
-<section style="display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.08em; color: var(--honey-deep)">PROJECT 01 · ARTEFACT 4</p>
-<h1 style="margin: 0; font-weight: 600; font-size: clamp(44px, 6.4vw, 80px); line-height: 1.02; letter-spacing: -0.02em">Metric ladder</h1>
-<p style="margin: 0; font-size: 20px; line-height: 1.55; max-width: 64ch; color: var(--ink-2)">Fourteen metrics on a four-step climb, from named, to defined, to baselined, to trended. Each one only moves up when the evidence allows it.</p>
+---
+<section class="flex col gap-16">
+<p class="m-0 mono fs-12 ls-08 c-honey-deep">PROJECT 01 · ARTEFACT 4</p>
+<h1 class="m-0" style="font-weight: 600; font-size: clamp(44px, 6.4vw, 80px); line-height: 1.02; letter-spacing: -0.02em">Metric ladder</h1>
+<p class="m-0 fs-20 lh-155 c-ink-2" style="max-width: 64ch">Fourteen metrics on a four-step climb, from named, to defined, to baselined, to trended. Each one only moves up when the evidence allows it.</p>
 </section>
 
-<section aria-labelledby="lad-h" style="border: 2px solid var(--ink); background: var(--card); box-shadow: 8px 8px 0 var(--shadow); padding: 22px; display: flex; flex-direction: column; gap: 18px">
-<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap"><h2 id="lad-h" style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 14px; font-weight: 400; letter-spacing: 0.08em">STEP REACHED · 1 NAMED · 2 DEFINED · 3 BASELINED · 4 TRENDED</h2></div>
+<section aria-labelledby="lad-h" class="flex col gap-18" style="border: 2px solid var(--ink); background: var(--card); box-shadow: 8px 8px 0 var(--shadow); padding: 22px">
+<div class="flex justify-between items-baseline gap-12 wrap"><h2 id="lad-h" style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 14px; font-weight: 400; letter-spacing: 0.08em">STEP REACHED · 1 NAMED · 2 DEFINED · 3 BASELINED · 4 TRENDED</h2></div>
 
-<div style="display: flex; flex-direction: column; gap: 6px">
-<div style="display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; border-bottom: 2px solid var(--ink); padding-bottom: 6px"><span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.06em">PROGRAMME</span><span style="font-style: italic; color: var(--muted)">Is it reaching people?</span></div>
+<div class="flex col gap-6">
+<div class="flex gap-12 items-baseline wrap" style="border-bottom: 2px solid var(--ink); padding-bottom: 6px"><span class="mono fs-12 ls-06">PROGRAMME</span><span class="italic c-muted">Is it reaching people?</span></div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">PRG-01</span>
-<span style="font-size: 16px">School Reach &amp; Adoption</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">PRG-01</span>
+<span class="fs-16">School Reach &amp; Adoption</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
-
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
-
-
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
-
-</span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">2/4</span>
-</div>
-
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">PRG-02</span>
-<span style="font-size: 16px">Community Reach &amp; Adoption</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
+
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">3/4</span>
+<span class="mono fs-11">2/4</span>
 </div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">PRG-03</span>
-<span style="font-size: 16px">Co-design Participation</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">PRG-02</span>
+<span class="fs-16">Community Reach &amp; Adoption</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">2/4</span>
+<span class="mono fs-11">3/4</span>
 </div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">PRG-03-01</span>
-<span style="font-size: 16px">Co-design groups engaged</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">PRG-03</span>
+<span class="fs-16">Co-design Participation</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
+
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">2/4</span>
+<span class="mono fs-11">2/4</span>
 </div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">PRG-03-02</span>
-<span style="font-size: 16px">Projected reach through resources</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">PRG-03-01</span>
+<span class="fs-16">Co-design groups engaged</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
+
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">2/4</span>
+<span class="mono fs-11">2/4</span>
 </div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">PRG-03-03</span>
-<span style="font-size: 16px">Varied settings of co-design groups</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">PRG-03-02</span>
+<span class="fs-16">Projected reach through resources</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
+
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">2/4</span>
+<span class="mono fs-11">2/4</span>
 </div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">PRG-04</span>
-<span style="font-size: 16px">Unplugged Transition Rate</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">PRG-03-03</span>
+<span class="fs-16">Varied settings of co-design groups</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
+
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">2/4</span>
+<span class="mono fs-11">2/4</span>
+</div>
+
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">PRG-04</span>
+<span class="fs-16">Unplugged Transition Rate</span>
+<span aria-hidden="true" class="flex gap-3">
+
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
+
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
+
+</span>
+<span class="mono fs-11">2/4</span>
 </div>
 
 </div>
 
-<div style="display: flex; flex-direction: column; gap: 6px">
-<div style="display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; border-bottom: 2px solid var(--ink); padding-bottom: 6px"><span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.06em">PRODUCT HEADLINE</span><span style="font-style: italic; color: var(--muted)">Is it working overall?</span></div>
+<div class="flex col gap-6">
+<div class="flex gap-12 items-baseline wrap" style="border-bottom: 2px solid var(--ink); padding-bottom: 6px"><span class="mono fs-12 ls-06">PRODUCT HEADLINE</span><span class="italic c-muted">Is it working overall?</span></div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">PRD-01</span>
-<span style="font-size: 16px">Total Active Users</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">PRD-01</span>
+<span class="fs-16">Total Active Users</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">4/4</span>
+<span class="mono fs-11">4/4</span>
 </div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">PRD-02</span>
-<span style="font-size: 16px">Meaningful Next Step Rate</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">PRD-02</span>
+<span class="fs-16">Meaningful Next Step Rate</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
+
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">1/4</span>
+<span class="mono fs-11">1/4</span>
 </div>
 
 </div>
 
-<div style="display: flex; flex-direction: column; gap: 6px">
-<div style="display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; border-bottom: 2px solid var(--ink); padding-bottom: 6px"><span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.06em">LEARNING MOMENTS</span><span style="font-style: italic; color: var(--muted)">What changed for them?</span></div>
+<div class="flex col gap-6">
+<div class="flex gap-12 items-baseline wrap" style="border-bottom: 2px solid var(--ink); padding-bottom: 6px"><span class="mono fs-12 ls-06">LEARNING MOMENTS</span><span class="italic c-muted">What changed for them?</span></div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">LM-01</span>
-<span style="font-size: 16px">Engagement</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">LM-01</span>
+<span class="fs-16">Engagement</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
+
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">2/4</span>
+<span class="mono fs-11">2/4</span>
 </div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">LM-02</span>
-<span style="font-size: 16px">Comprehension</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">LM-02</span>
+<span class="fs-16">Comprehension</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
+
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">2/4</span>
+<span class="mono fs-11">2/4</span>
 </div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">LM-03</span>
-<span style="font-size: 16px">Decision Quality</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">LM-03</span>
+<span class="fs-16">Decision Quality</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
+
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">2/4</span>
+<span class="mono fs-11">2/4</span>
 </div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">LM-04</span>
-<span style="font-size: 16px">Confidence</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">LM-04</span>
+<span class="fs-16">Confidence</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
+
+
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">2/4</span>
+<span class="mono fs-11">2/4</span>
 </div>
 
-<div style="display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; gap: 12px; align-items: center; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
-<span style="font-family: 'Silkscreen', monospace; font-size: 10px; color: var(--muted)">LM-05</span>
-<span style="font-size: 16px">Follow Through</span>
-<span aria-hidden="true" style="display: flex; gap: 3px">
+<div class="grid gap-12 items-center" style="grid-template-columns: 110px minmax(0, 1fr) minmax(0, 220px) 30px; padding: 6px 0; border-bottom: 1px dashed var(--rule)">
+<span class="mono fs-10 c-muted">LM-05</span>
+<span class="fs-16">Follow Through</span>
+<span aria-hidden="true" class="flex gap-3">
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
-
-
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
-<span style="flex: 1; height: 14px; background: var(--sage); display: block; color: #1e1e1e"></span>
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
+
+
+<span class="flex-1 block" style="height: 14px; background: var(--sage); color: #1e1e1e"></span>
 
 
 
-<span style="flex: 1; height: 14px; box-sizing: border-box; border: 1.5px solid var(--rule); display: block"></span>
+<span class="flex-1 border-box block" style="height: 14px; border: 1.5px solid var(--rule)"></span>
 
 </span>
-<span style="font-family: 'Silkscreen', monospace; font-size: 11px">3/4</span>
+<span class="mono fs-11">3/4</span>
 </div>
 
 </div>
 
-<details style="align-self: stretch"><summary style="list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; border: 2px dashed var(--ink); background: var(--paper-2); font-family: 'Silkscreen', monospace; letter-spacing: 0.06em; font-size: 11px">ROUGH WORK · SKETCHED FIRST · 1 SKETCH ▾</summary><div role="group" aria-label="Rough work" style="margin-top: 12px; align-self: stretch; border: 2px dashed var(--ink); background: var(--paper-2); padding: 18px 20px; display: flex; flex-direction: column; gap: 14px"><div style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap"><span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.08em">ROUGH WORK · SKETCHED FIRST</span><a href="rough-work-beeline.html" style="font-family: 'Silkscreen', monospace; font-size: 11px; letter-spacing: 0.06em; min-height: 24px">FLIP TO THE ROUGH WORK ▸</a></div><div style="display: flex; gap: 22px; overflow-x: auto; padding: 8px 4px 6px"><a href="rough-work-beeline.html#rw3" style="flex: 0 0 auto; width: 170px; text-decoration: none; display: flex; flex-direction: column; gap: 8px"><span style="position: relative; display: block; background: var(--card); border: 1.5px solid var(--rule); padding: 6px; transform: rotate(-0.8deg); box-shadow: 3px 4px 0 rgba(30,30,30,0.12)"><img src="assets/img/bl-board-3.jpg" alt="" style="width: 100%; height: 110px; object-fit: cover; object-position: top left; display: block"></span><span style="font-family: 'Excalifont', cursive; font-size: 15px; line-height: 1.15">What success feels like</span></a></div></div></details></section>
+<details style="align-self: stretch"><summary class="list-none inline-flex items-center gap-8 mono ls-06 fs-11" style="cursor: pointer; min-height: 44px; padding: 0 14px; border: 2px dashed var(--ink); background: var(--paper-2)">ROUGH WORK · SKETCHED FIRST · 1 SKETCH ▾</summary><div role="group" aria-label="Rough work" class="flex col gap-14" style="margin-top: 12px; align-self: stretch; border: 2px dashed var(--ink); background: var(--paper-2); padding: 18px 20px"><div class="flex justify-between items-baseline gap-12 wrap"><span class="mono fs-12 ls-08">ROUGH WORK · SKETCHED FIRST</span><a href="rough-work-beeline.html" class="mono fs-11 ls-06" style="min-height: 24px">FLIP TO THE ROUGH WORK ▸</a></div><div class="flex gap-22" style="overflow-x: auto; padding: 8px 4px 6px"><a href="rough-work-beeline.html#rw3" class="flex-none no-underline flex col gap-8" style="width: 170px"><span class="relative block" style="background: var(--card); border: 1.5px solid var(--rule); padding: 6px; transform: rotate(-0.8deg); box-shadow: 3px 4px 0 rgba(30,30,30,0.12)"><img src="assets/img/bl-board-3.jpg" alt="" class="w-full block" style="height: 110px; object-fit: cover; object-position: top left"></span><span class="hand fs-15 lh-115">What success feels like</span></a></div></div></details></section>
 
-<section aria-labelledby="why-h" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 14px">
-<div style="border: 2px solid var(--ink); background: var(--card); padding: 16px; display: flex; flex-direction: column; gap: 6px"><span id="why-h" style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--honey-deep)">WHY A LADDER</span><span style="font-size: 15px; line-height: 1.5">A metric that is only named is shown as only named, so the board reads a measurement plan with its gaps visible.</span></div>
-<div style="border: 2px solid var(--ink); background: var(--card); padding: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--honey-deep)">COMPARABILITY</span><span style="font-size: 15px; line-height: 1.5">Job-search clicks were redefined in August 2026, so nothing before July 2026 is comparable. July is the baseline: 1,925 clicks.</span></div>
-<div style="border: 2px solid var(--ink); background: var(--card); padding: 16px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--honey-deep)">IN ACTION</span><span style="font-size: 15px; line-height: 1.5">LM-03 and LM-05, read with the <span class="gl" tabindex="0">Ladder of Misinference<sup>?</sup><span class="gl-tip" role="tooltip"><b>LADDER OF MISINFERENCE</b>Alex Edmans’ four checks before trusting a finding: is it accurate, is the sample representative, could something else explain it, and does it hold beyond this case?</span></span>, are on the <span class="gl" tabindex="0">Beeline<sup>?</sup><span class="gl-tip" role="tooltip"><b>BEELINE</b>The Greater Manchester service that helps young people up to 25 explore careers and find a next step.</span></span> project’s score screen.</span><a href="beeline.html" style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; min-height: 24px">OPEN PROJECT 01 ▸</a></div>
+<section aria-labelledby="why-h" class="grid gap-14" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr))">
+<div class="flex col gap-6" style="border: 2px solid var(--ink); background: var(--card); padding: 16px"><span id="why-h" style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--honey-deep)">WHY A LADDER</span><span class="fs-15 lh-150">A metric that is only named is shown as only named, so the board reads a measurement plan with its gaps visible.</span></div>
+<div class="flex col gap-6" style="border: 2px solid var(--ink); background: var(--card); padding: 16px"><span class="mono fs-10 ls-06 c-honey-deep">COMPARABILITY</span><span class="fs-15 lh-150">Job-search clicks were redefined in August 2026, so nothing before July 2026 is comparable. July is the baseline: 1,925 clicks.</span></div>
+<div class="flex col gap-6" style="border: 2px solid var(--ink); background: var(--card); padding: 16px"><span class="mono fs-10 ls-06 c-honey-deep">IN ACTION</span><span class="fs-15 lh-150">LM-03 and LM-05, read with the <span class="gl" tabindex="0">Ladder of Misinference<sup>?</sup><span class="gl-tip" role="tooltip"><b>LADDER OF MISINFERENCE</b>Alex Edmans’ four checks before trusting a finding: is it accurate, is the sample representative, could something else explain it, and does it hold beyond this case?</span></span>, are on the <span class="gl" tabindex="0">Beeline<sup>?</sup><span class="gl-tip" role="tooltip"><b>BEELINE</b>The Greater Manchester service that helps young people up to 25 explore careers and find a next step.</span></span> project’s score screen.</span><a href="beeline.html" class="mono fs-10 ls-06" style="min-height: 24px">OPEN PROJECT 01 ▸</a></div>
 </section>
-
-<footer style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; border-top: 2px solid var(--ink); padding-top: 18px">
-<a href="beeline-decision-trail.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); text-decoration: none; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.06em">◂ DECISION TRAIL</a>
-<a href="beeline-experience-curve.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 2px solid var(--ink); background: var(--ink); color: var(--paper); text-decoration: none; font-family: 'Silkscreen', monospace; font-size: 13px; letter-spacing: 0.08em; box-shadow: 4px 4px 0 var(--honey)">NEXT ARTEFACT · MVP EXPERIENCE CURVE ▸</a>
-</footer>
-
-</div>
-</div>
-</main>
-</body>
-</html>

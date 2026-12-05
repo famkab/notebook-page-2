@@ -21,34 +21,35 @@ function apply(){
 }
 apply();
 
-var PAGES=[["Start here",""],["index.html","1","Contents"],["how-i-work.html","2","About me"],
- ["Projects",""],["beeline.html","3–8","Beeline"],["learning-meter.html","9–14","Learning Meter"],["jump-math.html","15–18","JUMP Math Lab"],["sugar.html","19–21","The Artificial Leaf"],
- ["Beeline artefacts",""],["beeline-service-landscape.html","·","Service landscape"],["beeline-problem-model.html","·","Problem model"],["beeline-decision-trail.html","·","Decision trail"],["beeline-metric-ladder.html","·","Metric ladder"],["beeline-experience-curve.html","·","MVP experience curve"],["beeline-conversational-layer.html","·","Conversational layer"],
- ["Other work",""],["edeh.html","22","Digital Education Hub"],["beeline-unplugged.html","23–26","Beeline Unplugged"],["mbacc-summit.html","27","MBacc Summit"],
- ["Skills",""],["skill-llm-evaluation.html","·","LLM evaluation"],["skill-feedback-design.html","·","Feedback design"],["skill-journey-mapping.html","·","Journey and experience mapping"],["skill-service-blueprints.html","·","Service blueprints"],["skill-co-design.html","·","Co-design"],["skill-personas.html","·","Personas"],["skill-ab-testing.html","·","A/B testing"],["skill-learning-analytics.html","·","Learning analytics"],["skill-prototyping.html","·","Prototyping"],
- ["Rough work",""],["rough-work-beeline.html","·","Behind Beeline"],["rough-work-learning-meter.html","·","Behind the Learning Meter"],["rough-work-jump-math.html","·","Behind JUMP Math Lab"],["rough-work-artificial-leaf.html","·","Behind The Artificial Leaf"]];
-var here=location.pathname.split("/").pop()||"index.html";
-function pagesHTML(){return PAGES.map(function(p){
-  if(p[1]==="") return '<div class="grp">'+p[0].toUpperCase()+'</div>';
-  return '<a href="'+(p[0]==="index.html"?"./":p[0])+'"'+(p[0]===here?' aria-current="page"':'')+'><small>'+(p[1]==="·"?"":"P. "+p[1])+'</small><span>'+p[2]+'</span></a>';}).join("")}
 function opt(g,v,label){var cur=g==="theme"?(document.documentElement.getAttribute("data-theme")==="dark"?"dark":"light"):store.get(g,g==="paper"?"page":"colour");return '<button type="button" data-set="'+g+'" data-val="'+v+'" aria-pressed="'+(cur===v)+'">'+label+'</button>'}
 function setHTML(){return '<div><h4>PAPER</h4><div class="opts">'+opt("paper","page","As drawn")+opt("paper","dots","Dots")+opt("paper","lined","Lined")+opt("paper","grid","Grid")+opt("paper","blank","Blank")+'</div></div>'+
  '<div><h4>INK</h4><div class="opts">'+opt("ink","colour","Muted colour")+opt("ink","black","Black only")+'</div></div>'}
-document.body.insertAdjacentHTML("beforeend",'<div class="nb-dock"><button type="button" id="nbPages" aria-expanded="false" aria-controls="nbPop">PAGES</button><button type="button" id="nbSet" aria-expanded="false" aria-controls="nbPop" aria-label="Reading settings">⚙ READING</button></div>');
+/* the dock and the Pages menu are real HTML from the layout; reading settings are added here */
+var here=location.pathname.split("/").pop()||"index.html";
+var dock=$(".nb-dock");
+if(!dock){document.body.insertAdjacentHTML("beforeend",'<div class="nb-dock"></div>');dock=$(".nb-dock")}
+dock.insertAdjacentHTML("beforeend",'<button type="button" id="nbSet" aria-expanded="false" aria-controls="nbPop" aria-label="Reading settings">⚙ READING</button>');
+var pagesNav=$("#nbPagesNav"), pagesBtn=$("#nbPages"), canPop=!!(pagesNav&&pagesNav.showPopover);
+function navOpen(){return pagesNav&&(canPop?pagesNav.matches(":popover-open"):!pagesNav.classList.contains("nb-closed"))}
+function navHide(){if(navOpen()){if(canPop)pagesNav.hidePopover();else{pagesNav.classList.add("nb-closed");navSync(false)}}}
+function navSync(isOpen){pagesBtn.setAttribute("aria-expanded",String(isOpen));if(isOpen){var a=$("a[aria-current]",pagesNav)||$("a",pagesNav);a&&a.focus()}}
+if(pagesNav&&pagesBtn){
+  if(canPop){pagesNav.addEventListener("toggle",function(e){var o=e.newState==="open";if(o)close();navSync(o);if(!o&&pagesNav.contains(document.activeElement))pagesBtn.focus()})}
+  else{pagesNav.removeAttribute("popover");pagesNav.classList.add("nb-closed");pagesBtn.onclick=function(){var o=pagesNav.classList.toggle("nb-closed")===false;if(o)close();navSync(o)}}
+}
 var open=null;
 function close(){var p=$("#nbPop");if(p)p.remove();if(open)open.setAttribute("aria-expanded","false");open=null}
 function show(btn,html,label){
-  if(open===btn){close();return} close();
+  if(open===btn){close();return} close(); navHide();
   document.body.insertAdjacentHTML("beforeend",'<div class="nb-pop" id="nbPop" role="dialog" aria-label="'+label+'">'+html+'</div>');
   btn.setAttribute("aria-expanded","true"); open=btn;
   $$("#nbPop button[data-set]").forEach(function(b){b.onclick=function(){store.set(b.dataset.set,b.dataset.val);apply();if(typeof syncDN==="function")syncDN();
     $$('#nbPop button[data-set="'+b.dataset.set+'"]').forEach(function(x){x.setAttribute("aria-pressed",x===b)})}});
   var f=$("#nbPop button, #nbPop a");f&&f.focus();
 }
-$("#nbPages").onclick=function(){show(this,pagesHTML(),"Notebook pages")};
 $("#nbSet").onclick=function(){show(this,setHTML(),"Reading settings")};
-document.addEventListener("click",function(e){if(open&&!e.target.closest(".nb-pop,.nb-dock"))close()});
-document.addEventListener("keydown",function(e){if(e.key==="Escape"&&open){var b=open;close();b.focus()}});
+document.addEventListener("click",function(e){if(open&&!e.target.closest(".nb-pop,.nb-dock"))close();if(!canPop&&navOpen()&&!e.target.closest(".nb-pop,.nb-dock"))navHide()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape"&&open){var b=open;close();b.focus()}if(e.key==="Escape"&&!canPop&&navOpen()){navHide();pagesBtn.focus()}});
 
 /* ---------- helper: numbered points on a chart open a note ---------- */
 function hotspots(svg,list,opts){
@@ -237,7 +238,7 @@ function gnorm(t){return String(t).toLowerCase().replace(/[“”"…\.]/g,"").r
 function metGet(){try{return JSON.parse(localStorage.getItem("fa-met")||"{}")||{}}catch(e){return {}}}
 function metSet(m){try{localStorage.setItem("fa-met",JSON.stringify(m))}catch(e){}}
 function metCount(m){return GLOSS.filter(function(t){return m[t]}).length}
-var pageLabel=(PAGES.filter(function(p){return p[0]===here})[0]||[,,document.title.split("·")[0].trim()])[2];
+var pageLabel=(function(){var c=$("#nbPagesNav a[aria-current] span");return c?c.textContent:document.title.split("·")[0].trim()})();
 if(page!=="glossary"){
   $$("main .gl").forEach(function(g){
     var tip=$(".gl-tip",g), b=tip&&$("b",tip); if(!b) return;

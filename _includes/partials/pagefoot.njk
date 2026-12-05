@@ -1,0 +1,8 @@
+<footer class="nb-foot{% if footer.plain %} nb-foot--plain{% endif %}">
+{%- if footer.prev %}
+<a class="nb-foot__prev" href="{{ footer.prev.href }}">{{ footer.prev.label | safe }}</a>
+{%- else %}
+<span class="nb-foot__note">{{ footer.note | safe }}</span>
+{%- endif %}
+<a class="nb-foot__next tone-{{ footer.next.tone }}" href="{{ footer.next.href }}">{{ footer.next.label | safe }}</a>
+</footer>

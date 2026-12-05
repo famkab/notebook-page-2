@@ -1,61 +1,59 @@
-<!doctype html>
-<html lang="en-GB">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Skill — Service blueprints · Fatima Abid</title>
-<meta name="description" content="Skill · Service blueprints">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="alternate icon" href="assets/img/favicon-32.png" sizes="32x32">
-<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;family=Silkscreen&amp;display=swap">
-<style>
-body{margin:0;background:var(--paper)}
-a{color:var(--ink)}a:hover{color:var(--lilac-deep)}
-.gl{border-bottom:1.5px dotted var(--lilac-deep);position:relative;cursor:help;outline:none}.gl:focus{background:var(--highlight)}.gl-tip{display:none;position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:260px;max-width:70vw;background:var(--card);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--shadow);padding:10px 12px;font:15px/1.45 Newsreader,Georgia,serif;font-style:normal;font-weight:400;color:var(--ink);text-align:left;white-space:normal;letter-spacing:0}.gl-tip b{display:block;font-family:Silkscreen,monospace;font-weight:400;font-size:11px;letter-spacing:.06em;margin-bottom:4px;color:var(--lilac-deep)}.gl-tip a{display:block;margin-top:6px;font-family:Silkscreen,monospace;font-size:10px;letter-spacing:.06em}.gl:hover .gl-tip,.gl:focus .gl-tip,.gl:focus-within .gl-tip{display:block}.gl sup{font-family:Silkscreen,monospace;font-size:8px;color:var(--lilac-deep);margin-left:1px}
-.sk-r{position:absolute;opacity:0;pointer-events:none}
-.sk-pane{display:none !important}
-#sk-sb-beeline:checked ~ #sb-beeline,#sk-sb-leaf:checked ~ #sb-leaf{display:block !important}
-.sk-tab{cursor:pointer;color:var(--ink);border:2px solid var(--ink);background:var(--card);padding:12px 14px;display:flex;flex-direction:column;gap:6px}
-.sk-tab .sk-on{display:none}.sk-tab .sk-off{display:inline}.sk-tab:hover{background:var(--honey-soft)}
-#sk-sb-beeline:checked ~ section .t-sb-beeline,#sk-sb-leaf:checked ~ section .t-sb-leaf{background:var(--honey-soft);box-shadow:4px 4px 0 var(--honey)}
-#sk-sb-beeline:checked ~ section .t-sb-beeline .sk-on,#sk-sb-leaf:checked ~ section .t-sb-leaf .sk-on{display:inline}
-#sk-sb-beeline:checked ~ section .t-sb-beeline .sk-off,#sk-sb-leaf:checked ~ section .t-sb-leaf .sk-off{display:none}
-#sk-sb-beeline:focus-visible ~ section .t-sb-beeline,#sk-sb-leaf:focus-visible ~ section .t-sb-leaf{outline:2px solid var(--lilac-deep);outline-offset:3px}
-</style>
-<link rel="stylesheet" href="assets/notebook.css">
-<script src="assets/notebook.js" defer></script>
-</head>
-<body data-page="skill-service-blueprints">
-<main>
-<div style="position: relative; min-height: 100%; box-sizing: border-box; padding: 28px clamp(16px, 4vw, 56px) 64px; font-family: 'Newsreader', Georgia, serif; color: var(--ink); background-color: var(--paper)">
-<div aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; background-image: radial-gradient(var(--paper-dot) 1.2px, transparent 1.3px); background-size: 22px 22px"></div>
-<div style="position: relative; max-width: 1160px; margin: 0 auto; display: flex; flex-direction: column; gap: 52px">
+---
+layout: layouts/notebook.njk
+title: "Skill — Service blueprints · Fatima Abid"
+description: "Skill · Service blueprints"
+gap: 52
+preHeader: |
+  <input type="radio" name="sk-proj" id="sk-sb-beeline" class="sk-r" checked aria-label="Show Beeline"><input type="radio" name="sk-proj" id="sk-sb-leaf" class="sk-r" aria-label="Show The Artificial Leaf">
 
-<input type="radio" name="sk-proj" id="sk-sb-beeline" class="sk-r" checked aria-label="Show Beeline"><input type="radio" name="sk-proj" id="sk-sb-leaf" class="sk-r" aria-label="Show The Artificial Leaf">
-<header style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; border: 2px solid var(--ink); background: var(--card); padding: 8px 12px; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.06em">
-<a href="./" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 12px; border: 2px solid var(--ink); text-decoration: none">◂ CONTENTS</a>
-<span style="display: inline-flex; align-items: center; gap: 8px; background: var(--honey-soft); border: 2px solid var(--ink); padding: 6px 10px"><span aria-hidden="true" style="width: 10px; height: 10px; background: var(--honey); display: block; color: #1e1e1e"></span>SKILL · SERVICE DESIGN AND CO-DESIGN</span>
-<span>FOUND IN 2 OF 4 PROJECTS</span>
-</header>
+header:
+  tone: "honey"
+  back:
+    href: "./"
+    label: "◂ CONTENTS"
+  chip:
+    text: "SKILL · SERVICE DESIGN AND CO-DESIGN"
+    dot: true
+  status: "FOUND IN 2 OF 4 PROJECTS"
+footer:
+  prev:
+    href: "skill-journey-mapping.html"
+    label: "◂ JOURNEY AND EXPERIENCE MAPPING"
+  next:
+    href: "skill-co-design.html"
+    label: "NEXT SKILL · CO-DESIGN (LUNDY MODEL) ▸"
+    tone: "honey"
+pageStyle: |
+  body{margin:0;background:var(--paper)}
+  a{color:var(--ink)}a:hover{color:var(--lilac-deep)}
+  .gl{border-bottom:1.5px dotted var(--lilac-deep);position:relative;cursor:help;outline:none}.gl:focus{background:var(--highlight)}.gl-tip{display:none;position:absolute;left:0;top:calc(100% + 6px);z-index:40;width:260px;max-width:70vw;background:var(--card);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--shadow);padding:10px 12px;font:15px/1.45 Newsreader,Georgia,serif;font-style:normal;font-weight:400;color:var(--ink);text-align:left;white-space:normal;letter-spacing:0}.gl-tip b{display:block;font-family:Silkscreen,monospace;font-weight:400;font-size:11px;letter-spacing:.06em;margin-bottom:4px;color:var(--lilac-deep)}.gl-tip a{display:block;margin-top:6px;font-family:Silkscreen,monospace;font-size:10px;letter-spacing:.06em}.gl:hover .gl-tip,.gl:focus .gl-tip,.gl:focus-within .gl-tip{display:block}.gl sup{font-family:Silkscreen,monospace;font-size:8px;color:var(--lilac-deep);margin-left:1px}
+  .sk-r{position:absolute;opacity:0;pointer-events:none}
+  .sk-pane{display:none !important}
+  #sk-sb-beeline:checked ~ #sb-beeline,#sk-sb-leaf:checked ~ #sb-leaf{display:block !important}
+  .sk-tab{cursor:pointer;color:var(--ink);border:2px solid var(--ink);background:var(--card);padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+  .sk-tab .sk-on{display:none}.sk-tab .sk-off{display:inline}.sk-tab:hover{background:var(--honey-soft)}
+  #sk-sb-beeline:checked ~ section .t-sb-beeline,#sk-sb-leaf:checked ~ section .t-sb-leaf{background:var(--honey-soft);box-shadow:4px 4px 0 var(--honey)}
+  #sk-sb-beeline:checked ~ section .t-sb-beeline .sk-on,#sk-sb-leaf:checked ~ section .t-sb-leaf .sk-on{display:inline}
+  #sk-sb-beeline:checked ~ section .t-sb-beeline .sk-off,#sk-sb-leaf:checked ~ section .t-sb-leaf .sk-off{display:none}
+  #sk-sb-beeline:focus-visible ~ section .t-sb-beeline,#sk-sb-leaf:focus-visible ~ section .t-sb-leaf{outline:2px solid var(--lilac-deep);outline-offset:3px}
 
-<section style="display: flex; flex-direction: column; gap: 18px">
-<p style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.08em; color: var(--honey-deep)">SKILL 4 OF 9 · SERVICE DESIGN AND CO-DESIGN</p>
-<h1 style="margin: 0; font-weight: 600; font-size: clamp(48px, 7vw, 88px); line-height: 1; letter-spacing: -0.02em">Service blueprints</h1>
-<p style="margin: 0; font-size: 21px; line-height: 1.55; max-width: 62ch; color: var(--ink-2)">A journey laid out phase by phase: what someone does, which touchpoint carries it, what happens behind it, and who supports them. I have drawn one in two projects, for a lab technology looking for a market and for a careers service for young people.</p>
+---
+<section class="flex col gap-18">
+<p class="m-0 mono fs-12 ls-08 c-honey-deep">SKILL 4 OF 9 · SERVICE DESIGN AND CO-DESIGN</p>
+<h1 class="m-0" style="font-weight: 600; font-size: clamp(48px, 7vw, 88px); line-height: 1; letter-spacing: -0.02em">Service blueprints</h1>
+<p class="m-0 fs-21 lh-155 c-ink-2" style="max-width: 62ch">A journey laid out phase by phase: what someone does, which touchpoint carries it, what happens behind it, and who supports them. I have drawn one in two projects, for a lab technology looking for a market and for a careers service for young people.</p>
 </section>
 
-<section aria-labelledby="where-h" style="display: flex; flex-direction: column; gap: 16px">
+<section aria-labelledby="where-h" class="flex col gap-16">
 <h2 id="where-h" style="margin: 0; font-family: 'Silkscreen', monospace; font-size: 13px; font-weight: 400; letter-spacing: 0.08em">WHERE IT SHOWS UP · PICK A PROJECT</h2>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 12px"><label for="sk-sb-beeline" class="sk-tab t-sb-beeline"><span style="font-family: 'Silkscreen', monospace; letter-spacing: 0.06em; font-size: 10px; color: var(--honey-deep)">PROJECT 01 · USED</span><b style="font-size: 18px; font-weight: 600">Beeline</b><span style="font-family: 'Silkscreen', monospace; letter-spacing: 0.06em; font-size: 10px"><span class="sk-off">SHOW ▾</span><span class="sk-on">SHOWING BELOW ▾</span></span></label><div style="border: 1.5px dashed var(--rule); padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; color: var(--faint)"><span style="font-family: 'Silkscreen', monospace; letter-spacing: 0.06em; font-size: 10px">PROJECT 02</span><span style="font-size: 18px">Learning Meter</span></div><div style="border: 1.5px dashed var(--rule); padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; color: var(--faint)"><span style="font-family: 'Silkscreen', monospace; letter-spacing: 0.06em; font-size: 10px">PROJECT 03</span><span style="font-size: 18px">JUMP Math Lab</span></div><label for="sk-sb-leaf" class="sk-tab t-sb-leaf"><span style="font-family: 'Silkscreen', monospace; letter-spacing: 0.06em; font-size: 10px; color: var(--honey-deep)">PROJECT 04 · USED</span><b style="font-size: 18px; font-weight: 600">The Artificial Leaf</b><span style="font-family: 'Silkscreen', monospace; letter-spacing: 0.06em; font-size: 10px"><span class="sk-off">SHOW ▾</span><span class="sk-on">SHOWING BELOW ▾</span></span></label></div>
+<div class="grid gap-12" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr))"><label for="sk-sb-beeline" class="sk-tab t-sb-beeline"><span class="mono ls-06 fs-10 c-honey-deep">PROJECT 01 · USED</span><b class="fs-18 fw-600">Beeline</b><span class="mono ls-06 fs-10"><span class="sk-off">SHOW ▾</span><span class="sk-on">SHOWING BELOW ▾</span></span></label><div class="flex col gap-6 c-faint" style="border: 1.5px dashed var(--rule); padding: 12px 14px"><span class="mono ls-06 fs-10">PROJECT 02</span><span class="fs-18">Learning Meter</span></div><div class="flex col gap-6 c-faint" style="border: 1.5px dashed var(--rule); padding: 12px 14px"><span class="mono ls-06 fs-10">PROJECT 03</span><span class="fs-18">JUMP Math Lab</span></div><label for="sk-sb-leaf" class="sk-tab t-sb-leaf"><span class="mono ls-06 fs-10 c-honey-deep">PROJECT 04 · USED</span><b class="fs-18 fw-600">The Artificial Leaf</b><span class="mono ls-06 fs-10"><span class="sk-off">SHOW ▾</span><span class="sk-on">SHOWING BELOW ▾</span></span></label></div>
 </section>
 
-<section aria-labelledby="rows-h" style="display: flex; flex-direction: column; gap: 16px">
-<div style="display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.08em; color: var(--muted)">HOW I DRAW ONE</span><h2 id="rows-h" style="margin: 0; font-size: 34px; font-weight: 600">The rows, across both blueprints</h2></div>
+<section aria-labelledby="rows-h" class="flex col gap-16">
+<div class="flex col gap-6"><span class="mono fs-12 ls-08 c-muted">HOW I DRAW ONE</span><h2 id="rows-h" style="margin: 0; font-size: 34px; font-weight: 600">The rows, across both blueprints</h2></div>
 <div style="border: 2px solid var(--ink); background: var(--card); overflow-x: auto">
-<table style="width: 100%; border-collapse: collapse; font-size: 16px; min-width: 560px">
-<thead><tr style="font-family: 'Silkscreen', monospace; font-size: 11px; letter-spacing: 0.06em; text-align: left; border-bottom: 2px solid var(--ink)"><th style="padding: 10px 14px; font-weight: 400">ROW</th><th style="padding: 10px 14px; font-weight: 400; width: 150px">ARTIFICIAL LEAF</th><th style="padding: 10px 14px; font-weight: 400; width: 150px">BEELINE</th></tr></thead>
+<table class="w-full fs-16" style="border-collapse: collapse; min-width: 560px">
+<thead><tr class="mono fs-11 ls-06 ta-left" style="border-bottom: 2px solid var(--ink)"><th class="fw-400" style="padding: 10px 14px">ROW</th><th class="fw-400" style="padding: 10px 14px; width: 150px">ARTIFICIAL LEAF</th><th class="fw-400" style="padding: 10px 14px; width: 150px">BEELINE</th></tr></thead>
 <tbody>
 <tr style="border-bottom: 1px dashed var(--rule)"><td style="padding: 10px 14px">Phases across the top</td><td style="padding: 10px 14px">■ investigation, evaluation, collaboration</td><td style="padding: 10px 14px">■ arrival to re-exploration</td></tr>
 <tr style="border-bottom: 1px dashed var(--rule)"><td style="padding: 10px 14px">What the person does</td><td style="padding: 10px 14px">■</td><td style="padding: 10px 14px">■</td></tr>
@@ -67,58 +65,47 @@ a{color:var(--ink)}a:hover{color:var(--lilac-deep)}
 </tbody>
 </table>
 </div>
-<span style="font-family: 'Excalifont', cursive; font-size: 17px; color: var(--honey-deep)">at Beeline, every phase also names the Learning Moment it should move</span>
+<span class="hand fs-17 c-honey-deep">at Beeline, every phase also names the Learning Moment it should move</span>
 </section>
 
 <section id="sb-beeline" class="sk-pane" aria-labelledby="bl-h" style="border: 2px solid var(--ink); background: var(--card); box-shadow: 8px 8px 0 var(--shadow)">
-<div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; background: var(--honey-soft); border-bottom: 2px solid var(--ink); padding: 8px 14px; font-family: 'Silkscreen', monospace; font-size: 11px; letter-spacing: 0.06em"><span>PROJECT 01 · BEELINE · 2026</span><span>FROM P. 23–26</span></div>
-<div style="padding: 22px; display: flex; flex-direction: column; gap: 18px">
+<div class="flex justify-between gap-10 wrap mono fs-11 ls-06" style="background: var(--honey-soft); border-bottom: 2px solid var(--ink); padding: 8px 14px"><span>PROJECT 01 · BEELINE · 2026</span><span>FROM P. 23–26</span></div>
+<div class="flex col gap-18" style="padding: 22px">
 <h3 id="bl-h" style="margin: 0; font-size: 30px; font-weight: 600">Beeline Discovery service blueprint</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.55; max-width: 66ch; color: var(--ink-2)">Five phases, from arrival to re-exploration. Offline touchpoints sit above the line of visibility and digital ones below it, with the intended experience curve, quotes from young people at each phase, the supporting roles, and the Learning Moment each phase is meant to move. The offline and online halves run the same discovery logic, and each phase favours a different half.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr)); gap: 10px">
-<div style="border: 1.5px solid var(--rule); padding: 12px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--honey-deep)">1 · ARRIVAL</span><span style="font-size: 14px"><b>Offline</b> An adult sets it up.</span><span style="font-size: 14px"><b>Online</b> They arrive alone.</span></div>
-<div style="border: 1.5px solid var(--rule); padding: 12px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--honey-deep)">2 · ACTIVE DISCOVERY</span><span style="font-size: 14px"><b>Offline</b> Cards, tally and panels, all live at once.</span><span style="font-size: 14px"><b>Online</b> One question at a time.</span></div>
-<div style="border: 1.5px solid var(--rule); padding: 12px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--honey-deep)">3 · THE REVEAL</span><span style="font-size: 14px"><b>Offline</b> A surprising score becomes a conversation.</span><span style="font-size: 14px"><b>Online</b> It lands on a screen with nobody there.</span></div>
-<div style="border: 1.5px solid var(--rule); padding: 12px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--honey-deep)">4 · THE BRIDGE</span><span style="font-size: 14px"><b>Offline</b> A code scanned later, often at home.</span><span style="font-size: 14px"><b>Online</b> The next page is one tap away.</span></div>
-<div style="border: 1.5px solid var(--rule); padding: 12px; display: flex; flex-direction: column; gap: 6px"><span style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--honey-deep)">5 · COMING BACK</span><span style="font-size: 14px"><b>Offline</b> Needs the pack, and usually the adult.</span><span style="font-size: 14px"><b>Online</b> Free to return, any hour.</span></div>
+<p class="m-0 fs-17 lh-155 c-ink-2" style="max-width: 66ch">Five phases, from arrival to re-exploration. Offline touchpoints sit above the line of visibility and digital ones below it, with the intended experience curve, quotes from young people at each phase, the supporting roles, and the Learning Moment each phase is meant to move. The offline and online halves run the same discovery logic, and each phase favours a different half.</p>
+<div class="grid gap-10" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 190px), 1fr))">
+<div class="flex col gap-6" style="border: 1.5px solid var(--rule); padding: 12px"><span class="mono fs-10 ls-06 c-honey-deep">1 · ARRIVAL</span><span class="fs-14"><b>Offline</b> An adult sets it up.</span><span class="fs-14"><b>Online</b> They arrive alone.</span></div>
+<div class="flex col gap-6" style="border: 1.5px solid var(--rule); padding: 12px"><span class="mono fs-10 ls-06 c-honey-deep">2 · ACTIVE DISCOVERY</span><span class="fs-14"><b>Offline</b> Cards, tally and panels, all live at once.</span><span class="fs-14"><b>Online</b> One question at a time.</span></div>
+<div class="flex col gap-6" style="border: 1.5px solid var(--rule); padding: 12px"><span class="mono fs-10 ls-06 c-honey-deep">3 · THE REVEAL</span><span class="fs-14"><b>Offline</b> A surprising score becomes a conversation.</span><span class="fs-14"><b>Online</b> It lands on a screen with nobody there.</span></div>
+<div class="flex col gap-6" style="border: 1.5px solid var(--rule); padding: 12px"><span class="mono fs-10 ls-06 c-honey-deep">4 · THE BRIDGE</span><span class="fs-14"><b>Offline</b> A code scanned later, often at home.</span><span class="fs-14"><b>Online</b> The next page is one tap away.</span></div>
+<div class="flex col gap-6" style="border: 1.5px solid var(--rule); padding: 12px"><span class="mono fs-10 ls-06 c-honey-deep">5 · COMING BACK</span><span class="fs-14"><b>Offline</b> Needs the pack, and usually the adult.</span><span class="fs-14"><b>Online</b> Free to return, any hour.</span></div>
 </div>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px">
-<img src="assets/img/bu-blueprint.jpg" alt="A service blueprint across five phases from arrival to re-exploration. Offline touchpoints sit above a line of visibility and digital ones below it, with an intended experience curve, quotes from young people at each phase, the supporting roles, and the learning moment each phase is meant to move." style="width: 100%; max-height: 520px; object-fit: cover; object-position: top; border: 1.5px solid var(--rule); display: block">
-<figcaption style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">ROUGH WORK · THE BLUEPRINT ITSELF</figcaption>
+<figure class="m-0 flex col gap-8">
+<img src="assets/img/bu-blueprint.jpg" alt="A service blueprint across five phases from arrival to re-exploration. Offline touchpoints sit above a line of visibility and digital ones below it, with an intended experience curve, quotes from young people at each phase, the supporting roles, and the learning moment each phase is meant to move." class="w-full block" style="max-height: 520px; object-fit: cover; object-position: top; border: 1.5px solid var(--rule)">
+<figcaption class="mono fs-10 ls-06 c-muted">ROUGH WORK · THE BLUEPRINT ITSELF</figcaption>
 </figure>
-<a href="beeline-unplugged.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); text-decoration: none; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.06em">OPEN BEELINE UNPLUGGED · P. 23–26 ▸</a>
+<a href="beeline-unplugged.html" class="inline-flex items-center no-underline mono fs-12 ls-06" style="align-self: flex-start; min-height: 44px; padding: 0 16px; border: 2px solid var(--ink)">OPEN BEELINE UNPLUGGED · P. 23–26 ▸</a>
 </div>
 </section>
 
 <section id="sb-leaf" class="sk-pane" aria-labelledby="lf-h" style="border: 2px solid var(--ink); background: var(--card); box-shadow: 8px 8px 0 var(--shadow)">
-<div style="display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; background: var(--rose-soft); border-bottom: 2px solid var(--ink); padding: 8px 14px; font-family: 'Silkscreen', monospace; font-size: 11px; letter-spacing: 0.06em"><span>PROJECT 04 · THE ARTIFICIAL LEAF · 2021–2022</span><span>FROM P. 19–21</span></div>
-<div style="padding: 22px; display: flex; flex-direction: column; gap: 18px">
+<div class="flex justify-between gap-10 wrap mono fs-11 ls-06" style="background: var(--rose-soft); border-bottom: 2px solid var(--ink); padding: 8px 14px"><span>PROJECT 04 · THE ARTIFICIAL LEAF · 2021–2022</span><span>FROM P. 19–21</span></div>
+<div class="flex col gap-18" style="padding: 22px">
 <h3 id="lf-h" style="margin: 0; font-size: 30px; font-weight: 600">A company looking for new technologies</h3>
-<p style="margin: 0; font-size: 17px; line-height: 1.55; max-width: 66ch; color: var(--ink-2)">The service from the point of view of a company looking for new technologies, drawn from the Laurentia interview. Main stages across the top, then user actions, touchpoints and stakeholders, with an experience map underneath tracking how it feels at each step. A second version added what happens behind each step: what the institute does in response, and what each step needs. The blueprints aligned the science and business sides and shaped CO/LAB, the onboarding tool I pitched at the SUGAR Expo in San Francisco.</p>
-<figure style="margin: 0; display: flex; flex-direction: column; gap: 8px">
-<img src="assets/img/sg-rough-blueprint.jpg" alt="A service blueprint across an investigation phase, an evaluation phase and a collaboration phase, with rows for evidence, main stages, user action, front-stage interactions with the company, the line of visibility, back-stage interactions with the institute's business development office, and support processes." style="width: 100%; border: 1.5px solid var(--rule); display: block">
-<figcaption style="font-family: 'Silkscreen', monospace; font-size: 10px; letter-spacing: 0.06em; color: var(--muted)">ROUGH WORK · THE SUPPORT-PROCESS VERSION</figcaption>
+<p class="m-0 fs-17 lh-155 c-ink-2" style="max-width: 66ch">The service from the point of view of a company looking for new technologies, drawn from the Laurentia interview. Main stages across the top, then user actions, touchpoints and stakeholders, with an experience map underneath tracking how it feels at each step. A second version added what happens behind each step: what the institute does in response, and what each step needs. The blueprints aligned the science and business sides and shaped CO/LAB, the onboarding tool I pitched at the SUGAR Expo in San Francisco.</p>
+<figure class="m-0 flex col gap-8">
+<img src="assets/img/sg-rough-blueprint.jpg" alt="A service blueprint across an investigation phase, an evaluation phase and a collaboration phase, with rows for evidence, main stages, user action, front-stage interactions with the company, the line of visibility, back-stage interactions with the institute's business development office, and support processes." class="w-full block" style="border: 1.5px solid var(--rule)">
+<figcaption class="mono fs-10 ls-06 c-muted">ROUGH WORK · THE SUPPORT-PROCESS VERSION</figcaption>
 </figure>
-<a href="sugar.html" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); text-decoration: none; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.06em">OPEN THE ARTIFICIAL LEAF · P. 19–21 ▸</a>
+<a href="sugar.html" class="inline-flex items-center no-underline mono fs-12 ls-06" style="align-self: flex-start; min-height: 44px; padding: 0 16px; border: 2px solid var(--ink)">OPEN THE ARTIFICIAL LEAF · P. 19–21 ▸</a>
 </div>
 </section>
 
-<section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 28px; border-top: 1.5px solid var(--ink); padding-top: 22px">
-<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Silkscreen', monospace; letter-spacing: 0.06em; font-size: 11px; color: var(--muted)">TOOLS</span><div style="display: flex; flex-wrap: wrap; gap: 8px"><span style="border: 1.5px solid var(--rule); padding: 5px 10px; font-size: 15px">Excalidraw</span><span style="border: 1.5px solid var(--rule); padding: 5px 10px; font-size: 15px">Figma</span><span style="border: 1.5px solid var(--rule); padding: 5px 10px; font-size: 15px">Miro</span></div></div>
-<div style="display: flex; flex-direction: column; gap: 10px"><span style="font-family: 'Silkscreen', monospace; letter-spacing: 0.06em; font-size: 11px; color: var(--muted)">RELATED SKILLS</span><div style="display: flex; flex-wrap: wrap; gap: 8px"><a href="skill-journey-mapping.html" style="display: inline-flex; align-items: center; gap: 8px; border: 2px solid var(--ink); background: var(--card); padding: 8px 12px; text-decoration: none; font-size: 16px"><span aria-hidden="true" style="width: 10px; height: 10px; background: var(--honey); display: block; color: #1e1e1e"></span>Journey and experience mapping ▸</a><a href="skill-co-design.html" style="display: inline-flex; align-items: center; gap: 8px; border: 2px solid var(--ink); background: var(--card); padding: 8px 12px; text-decoration: none; font-size: 16px"><span aria-hidden="true" style="width: 10px; height: 10px; background: var(--honey); display: block; color: #1e1e1e"></span>Co-design (Lundy model) ▸</a><a href="skill-prototyping.html" style="display: inline-flex; align-items: center; gap: 8px; border: 2px solid var(--ink); background: var(--card); padding: 8px 12px; text-decoration: none; font-size: 16px"><span aria-hidden="true" style="width: 10px; height: 10px; background: var(--rose); display: block; color: #1e1e1e"></span>Prototyping ▸</a></div></div>
+<section class="grid gap-28" style="grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); border-top: 1.5px solid var(--ink); padding-top: 22px">
+<div class="flex col gap-10"><span class="mono ls-06 fs-11 c-muted">TOOLS</span><div class="flex wrap gap-8"><span class="fs-15" style="border: 1.5px solid var(--rule); padding: 5px 10px">Excalidraw</span><span class="fs-15" style="border: 1.5px solid var(--rule); padding: 5px 10px">Figma</span><span class="fs-15" style="border: 1.5px solid var(--rule); padding: 5px 10px">Miro</span></div></div>
+<div class="flex col gap-10"><span class="mono ls-06 fs-11 c-muted">RELATED SKILLS</span><div class="flex wrap gap-8"><a href="skill-journey-mapping.html" class="inline-flex items-center gap-8 no-underline fs-16" style="border: 2px solid var(--ink); background: var(--card); padding: 8px 12px"><span aria-hidden="true" class="block" style="width: 10px; height: 10px; background: var(--honey); color: #1e1e1e"></span>Journey and experience mapping ▸</a><a href="skill-co-design.html" class="inline-flex items-center gap-8 no-underline fs-16" style="border: 2px solid var(--ink); background: var(--card); padding: 8px 12px"><span aria-hidden="true" class="block" style="width: 10px; height: 10px; background: var(--honey); color: #1e1e1e"></span>Co-design (Lundy model) ▸</a><a href="skill-prototyping.html" class="inline-flex items-center gap-8 no-underline fs-16" style="border: 2px solid var(--ink); background: var(--card); padding: 8px 12px"><span aria-hidden="true" class="block" style="width: 10px; height: 10px; background: var(--rose); color: #1e1e1e"></span>Prototyping ▸</a></div></div>
 </section>
-<section style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; border: 2px solid var(--ink); background: var(--honey-soft); padding: 16px 18px">
-<div style="display: flex; flex-direction: column; gap: 4px"><span style="font-family: 'Silkscreen', monospace; letter-spacing: 0.06em; font-size: 10px; color: var(--honey-deep)">WORK WITH ME</span><b style="font-size: 20px; font-weight: 600">Service design and co-design workshops</b><span style="font-size: 15px; color: var(--ink-3)">Landscapes, blueprints, discovery sessions with users and partners</span></div>
-<a href="./#work-h" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); background: var(--card); text-decoration: none; font-family: 'Silkscreen', monospace; letter-spacing: 0.06em; font-size: 12px">ASK ME FOR A DAY RATE ▸</a>
+<section class="flex wrap justify-between items-center gap-14" style="border: 2px solid var(--ink); background: var(--honey-soft); padding: 16px 18px">
+<div class="flex col gap-4"><span class="mono ls-06 fs-10 c-honey-deep">WORK WITH ME</span><b class="fs-20 fw-600">Service design and co-design workshops</b><span class="fs-15 c-ink-3">Landscapes, blueprints, discovery sessions with users and partners</span></div>
+<a href="./#work-h" class="inline-flex items-center no-underline mono ls-06 fs-12" style="min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); background: var(--card)">ASK ME FOR A DAY RATE ▸</a>
 </section>
-
-<footer style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; border-top: 2px solid var(--ink); padding-top: 18px">
-<a href="skill-journey-mapping.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 2px solid var(--ink); text-decoration: none; font-family: 'Silkscreen', monospace; font-size: 12px; letter-spacing: 0.06em">◂ JOURNEY AND EXPERIENCE MAPPING</a>
-<a href="skill-co-design.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border: 2px solid var(--ink); background: var(--ink); color: var(--paper); text-decoration: none; font-family: 'Silkscreen', monospace; font-size: 13px; letter-spacing: 0.08em; box-shadow: 4px 4px 0 var(--honey)">NEXT SKILL · CO-DESIGN (LUNDY MODEL) ▸</a>
-</footer>
-
-</div>
-</div>
-</main>
-</body>
-</html>

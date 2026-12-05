@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{ title | safe }}</title>
+<meta name="description" content="{{ description | safe }}">
+{%- if canonical %}
+<link rel="canonical" href="{{ canonical }}">
+{%- endif %}
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="assets/img/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&amp;family=Silkscreen&amp;display=swap">
+{%- if pageStyle %}
+<style>
+{{ pageStyle | safe }}</style>
+{%- endif %}
+{%- if figtree %}
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800;900&amp;display=swap">
+{%- endif %}
+<link rel="stylesheet" href="assets/notebook.css">
+<script src="assets/notebook.js" defer></script>
+</head>
+<body data-page="{{ page.filePathStem | replace('/', '') }}">
+<main>
+<div class="nb-sheet{% if paper == 'grid' %} nb-sheet--rough{% endif %}">
+<div aria-hidden="true" class="nb-paper nb-paper--{{ paper or 'dots' }}"></div>
+<div class="nb-column{% if narrow %} nb-column--narrow{% endif %}{% if gap and gap != 52 %} nb-column--gap-{{ gap }}{% endif %}">
+{%- if preHeader %}
+{{ preHeader | safe }}
+{%- endif %}
+{%- if header %}
+{% include "partials/topbar.njk" %}
+{%- endif %}
+{{ content | safe }}
+{%- if footer %}
+{% include "partials/pagefoot.njk" %}
+{%- endif %}
+</div>
+</div>
+</main>
+{% include "partials/pages-menu.njk" %}
+</body>
+</html>

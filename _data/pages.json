@@ -1,0 +1,172 @@
+[
+  {
+    "group": "Start here",
+    "pages": [
+      {
+        "file": "index.html",
+        "num": "1",
+        "title": "Contents"
+      },
+      {
+        "file": "how-i-work.html",
+        "num": "2",
+        "title": "About me"
+      }
+    ]
+  },
+  {
+    "group": "Projects",
+    "pages": [
+      {
+        "file": "beeline.html",
+        "num": "3–8",
+        "title": "Beeline"
+      },
+      {
+        "file": "learning-meter.html",
+        "num": "9–14",
+        "title": "Learning Meter"
+      },
+      {
+        "file": "jump-math.html",
+        "num": "15–18",
+        "title": "JUMP Math Lab"
+      },
+      {
+        "file": "sugar.html",
+        "num": "19–21",
+        "title": "The Artificial Leaf"
+      }
+    ]
+  },
+  {
+    "group": "Beeline artefacts",
+    "pages": [
+      {
+        "file": "beeline-service-landscape.html",
+        "num": "",
+        "title": "Service landscape"
+      },
+      {
+        "file": "beeline-problem-model.html",
+        "num": "",
+        "title": "Problem model"
+      },
+      {
+        "file": "beeline-decision-trail.html",
+        "num": "",
+        "title": "Decision trail"
+      },
+      {
+        "file": "beeline-metric-ladder.html",
+        "num": "",
+        "title": "Metric ladder"
+      },
+      {
+        "file": "beeline-experience-curve.html",
+        "num": "",
+        "title": "MVP experience curve"
+      },
+      {
+        "file": "beeline-conversational-layer.html",
+        "num": "",
+        "title": "Conversational layer"
+      }
+    ]
+  },
+  {
+    "group": "Other work",
+    "pages": [
+      {
+        "file": "edeh.html",
+        "num": "22",
+        "title": "Digital Education Hub"
+      },
+      {
+        "file": "beeline-unplugged.html",
+        "num": "23–26",
+        "title": "Beeline Unplugged"
+      },
+      {
+        "file": "mbacc-summit.html",
+        "num": "27",
+        "title": "MBacc Summit"
+      }
+    ]
+  },
+  {
+    "group": "Skills",
+    "pages": [
+      {
+        "file": "skill-llm-evaluation.html",
+        "num": "",
+        "title": "LLM evaluation"
+      },
+      {
+        "file": "skill-feedback-design.html",
+        "num": "",
+        "title": "Feedback design"
+      },
+      {
+        "file": "skill-journey-mapping.html",
+        "num": "",
+        "title": "Journey and experience mapping"
+      },
+      {
+        "file": "skill-service-blueprints.html",
+        "num": "",
+        "title": "Service blueprints"
+      },
+      {
+        "file": "skill-co-design.html",
+        "num": "",
+        "title": "Co-design"
+      },
+      {
+        "file": "skill-personas.html",
+        "num": "",
+        "title": "Personas"
+      },
+      {
+        "file": "skill-ab-testing.html",
+        "num": "",
+        "title": "A/B testing"
+      },
+      {
+        "file": "skill-learning-analytics.html",
+        "num": "",
+        "title": "Learning analytics"
+      },
+      {
+        "file": "skill-prototyping.html",
+        "num": "",
+        "title": "Prototyping"
+      }
+    ]
+  },
+  {
+    "group": "Rough work",
+    "pages": [
+      {
+        "file": "rough-work-beeline.html",
+        "num": "",
+        "title": "Behind Beeline"
+      },
+      {
+        "file": "rough-work-learning-meter.html",
+        "num": "",
+        "title": "Behind the Learning Meter"
+      },
+      {
+        "file": "rough-work-jump-math.html",
+        "num": "",
+        "title": "Behind JUMP Math Lab"
+      },
+      {
+        "file": "rough-work-artificial-leaf.html",
+        "num": "",
+        "title": "Behind The Artificial Leaf"
+      }
+    ]
+  }
+]
